@@ -1,0 +1,104 @@
+{
+"slug": "02_kodak_digital_camera",
+"accent": "#FFB800",
+"caption_accent": "FFB800",
+"bg": "#0c0b09",
+"beats": [
+{
+"say": "Kodak invented the digital camera. Then digital photography helped bankrupt it.",
+"v": {
+"type": "title",
+"kicker": "1975",
+"lines": [
+"Kodak invented",
+"the digital"
+],
+"accent": "camera.",
+"icon": "📸"
+}
+},
+{
+"say": "In 1975, a young Kodak engineer named Steve Sasson built it from spare parts.",
+"v": {
+"type": "title",
+"kicker": "KODAK LAB",
+"lines": [
+"Built by",
+"engineer"
+],
+"accent": "Steve Sasson",
+"icon": "🔧"
+}
+},
+{
+"say": "It weighed eight pounds. Each black and white photo took twenty three seconds to save, onto a cassette tape.",
+"v": {
+"type": "number",
+"from": 0,
+"to": 23,
+"suffix": "s",
+"label": "to save one photo",
+"icon": "📼"
+}
+},
+{
+"say": "Resolution? Zero point zero one megapixels.",
+"v": {
+"type": "title",
+"lines": [
+"Resolution:"
+],
+"accent": "0.01 MP",
+"icon": "🔍"
+}
+},
+{
+"say": "But Kodak's money machine was film. The camera never went into production.",
+"v": {
+"type": "stamp",
+"lines": [
+"The camera?"
+],
+"stamp": "SHELVED",
+"icon": "🎞️"
+}
+},
+{
+"say": "Here's the twist. The world went digital anyway. And film sales collapsed.",
+"v": {
+"type": "chart",
+"dir": "down",
+"label": "Film",
+"end": "Collapse",
+"icon": "📉"
+}
+},
+{
+"say": "In 2012, the company that invented the digital camera filed for bankruptcy.",
+"v": {
+"type": "versus",
+"a": [
+"Invented it",
+"1975"
+],
+"b": [
+"Bankrupt",
+"2012"
+],
+"icon": "⚖️"
+}
+},
+{
+"say": "If you don't disrupt yourself, someone else will. Follow for a billion dollar mistake every day.",
+"v": {
+"type": "cta",
+"lines": [
+"Disrupt yourself",
+"or someone"
+],
+"accent": "else will.",
+"icon": "💡"
+}
+}
+]
+}

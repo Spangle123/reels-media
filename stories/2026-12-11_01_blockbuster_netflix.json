@@ -1,0 +1,104 @@
+{
+"slug": "01_blockbuster_netflix",
+"accent": "#E50914",
+"bg": "#0b0b0d",
+"beats": [
+{
+"say": "In 2000, Blockbuster could have bought Netflix for fifty million dollars.",
+"v": {
+"type": "title",
+"kicker": "2000",
+"lines": [
+"Blockbuster could",
+"buy Netflix for"
+],
+"accent": "$50M",
+"icon": "📼"
+}
+},
+{
+"say": "Netflix was losing money. So its founders flew to Dallas to sell it.",
+"v": {
+"type": "title",
+"lines": [
+"Netflix was",
+"losing money."
+],
+"accent": "For sale.",
+"icon": "✈️"
+}
+},
+{
+"say": "The asking price? Fifty million. Blockbuster was a thousand times their size.",
+"v": {
+"type": "number",
+"from": 0,
+"to": 50,
+"prefix": "$",
+"suffix": "M",
+"label": "the asking price",
+"icon": "💰"
+}
+},
+{
+"say": "Blockbuster's CEO called the dot com hype completely overblown. And said no.",
+"v": {
+"type": "stamp",
+"lines": [
+"Blockbuster's",
+"answer:"
+],
+"stamp": "NO.",
+"icon": "❌"
+}
+},
+{
+"say": "Here's the part that stings. Blockbuster made a fortune on late fees. Netflix's whole pitch was no late fees.",
+"v": {
+"type": "title",
+"lines": [
+"Their cash cow:"
+],
+"accent": "Late fees.",
+"icon": "⏰"
+}
+},
+{
+"say": "Ten years later, Blockbuster filed for bankruptcy.",
+"v": {
+"type": "chart",
+"dir": "down",
+"label": "Blockbuster",
+"end": "Bankrupt · 2010",
+"icon": "📉"
+}
+},
+{
+"say": "Netflix? It became worth more than a hundred and fifty billion dollars.",
+"v": {
+"type": "versus",
+"a": [
+"Blockbuster",
+"Bankrupt"
+],
+"b": [
+"Netflix",
+"$150B+"
+],
+"icon": "🍿"
+}
+},
+{
+"say": "Would you have bought it? Follow for a billion dollar mistake every day.",
+"v": {
+"type": "cta",
+"lines": [
+"Would you",
+"have bought it?"
+],
+"accent": "Comment.",
+"icon": "💬"
+}
+}
+]
+}

@@ -1,0 +1,116 @@
+{
+"slug": "03_microsoft_dos_deal",
+"accent": "#2BA8FF",
+"caption_accent": "FFD400",
+"bg": "#090b10",
+"beats": [
+{
+"say": "Bill Gates sold IBM an operating system he didn't own yet.",
+"v": {
+"type": "title",
+"kicker": "1980",
+"lines": [
+"Gates sold IBM",
+"an OS he"
+],
+"accent": "didn't own.",
+"icon": "💻"
+}
+},
+{
+"say": "IBM needed software for its first personal computer. Microsoft said yes.",
+"v": {
+"type": "title",
+"lines": [
+"IBM needed an OS.",
+"Microsoft said:"
+],
+"accent": "Yes.",
+"icon": "🤝"
+}
+},
+{
+"say": "Problem. Microsoft didn't have one. So it licensed one from a small Seattle company.",
+"v": {
+"type": "stamp",
+"lines": [
+"Microsoft's OS?"
+],
+"stamp": "NONE",
+"icon": "🤷"
+}
+},
+{
+"say": "Its nickname? Q DOS. The quick and dirty operating system.",
+"v": {
+"type": "title",
+"kicker": "SEATTLE",
+"lines": [
+"Its nickname:"
+],
+"accent": "QDOS",
+"icon": "💾"
+}
+},
+{
+"say": "Microsoft then bought the full rights. Total cost, about seventy five thousand dollars.",
+"v": {
+"type": "number",
+"from": 0,
+"to": 75000,
+"prefix": "$",
+"label": "for the full rights",
+"icon": "💵"
+}
+},
+{
+"say": "Here's the genius move. Microsoft licensed it to IBM, but kept the right to sell it to other computer makers too.",
+"v": {
+"type": "title",
+"lines": [
+"The genius move:",
+"keep the"
+],
+"accent": "rights.",
+"icon": "🧠"
+}
+},
+{
+"say": "When IBM compatible clones flooded the market, they all needed an operating system. Microsoft sold it to them.",
+"v": {
+"type": "chart",
+"dir": "up",
+"label": "Microsoft",
+"end": "Every clone",
+"icon": "📈"
+}
+},
+{
+"say": "Seventy five thousand dollars turned into an empire.",
+"v": {
+"type": "versus",
+"a": [
+"Paid",
+"$75K"
+],
+"b": [
+"Built",
+"Empire"
+],
+"icon": "👑"
+}
+},
+{
+"say": "IBM had the hardware. Microsoft kept the rights. Follow for a billion dollar mistake every day.",
+"v": {
+"type": "cta",
+"lines": [
+"Never give up",
+"your"
+],
+"accent": "rights.",
+"icon": "🔑"
+}
+}
+]
+}

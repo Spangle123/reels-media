@@ -1,0 +1,31 @@
+# Operating system: how this account learns
+
+Niche: **Billion-Dollar Mistakes**, true business stories as faceless animated reels.
+Priority: sustainable revenue > 100K real followers > 1M organic views. Never invent analytics, never buy growth, label AI content.
+
+## Daily loop (every morning, ~7:45 ET)
+1. **Pull metrics** (Windsor, instagram connector) for every posted reel. Fill the 24h / 72h / 7d columns in `log/videos.csv` once each reel reaches that age, never earlier. Add `followers_at_check`.
+2. **Review** `log/videos.csv` + `log/LEARNINGS.md`. Compare reels only at equal ages (24h vs 24h).
+3. **Decide 3 slots:**
+   - **Proven:** the best format so far by watch% × shares (baseline phase: the best-performing day-1 structure).
+   - **Improved:** the same concept type, fixing the biggest measured weakness (e.g. high skip rate → new hook; low watch% → shorter).
+   - **Experimental:** one new approach inside the niche (format, narration style, visuals, length, subtitle style, story structure).
+   - Change **one main variable per slot** vs. its comparison reel, and write it in `variable_tested`.
+4. **Produce**: fact-check (2+ sources each claim), write story JSON → `stories/`, render with `system/scripts/story_reel.py`, check with `inspect_video.py`, fix, then push the MP4 to `<date>/`.
+5. **Publish** via Windsor `create_video_post` from the raw GitHub URL at ~11:30, 15:30 and 20:30 ET (`is_ai_generated: true`), per the approval rule in README.
+6. **Log** a row per reel (creative characteristics + cost) and append lessons to `LEARNINGS.md`.
+
+## Decision rules
+- **Primary score** = watch_pct_24h (avg watch ÷ length) × (1 + 10 × (shares+saves)/reach). Skip rate is the hook diagnostic.
+- Don't drop a format after one weak reel: needs **3 reels below the account median at the same age**.
+- Promote a change into the code (`system/`) only after it wins **2 of 3** tests; bump `system/VERSION`, note it in `system/CHANGELOG.md`, keep the old version in git history.
+- Under ~1,000 views per reel, results are noise; treat them as directional only.
+- Revenue beats views: from ~1K followers, prefer formats that drive saves/profile visits (product intent) over pure views.
+
+## Metric limits (be honest)
+- Instagram's API gives no per-reel completion curve; **watch_pct = avg watch time ÷ length** is the proxy.
+- Followers gained per reel isn't available for Reels (`media_follows` isn't supported). Use the daily follower delta; Instagram only gives it once the account has 100+ followers.
+- Production cost: local tools are $0 per reel (Kokoro, Parakeet, HyperFrames, GitHub, Windsor current plan). The Claude subscription isn't attributed per reel.
+
+## Experiment backlog (rotate through these)
+Length 20–25 s vs 35–45 s · hook types: number-first, question, "nobody talks about", POV · narration: male vs female voice, faster speed · structure: twist at end, "would you take this deal?" interactive, part 1/2 cliffhanger, top-3 list · visuals: chart-heavy vs icon-heavy, real-company colour vs house style · captions: pop vs karaoke vs big centre words · loop ending (last frame → first line).

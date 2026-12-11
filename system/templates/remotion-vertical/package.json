@@ -1,0 +1,3 @@
+{ "name": "remotion-vertical", "private": true,
+  "scripts": { "studio": "remotion studio", "render": "remotion render src/index.ts Reel out.mp4 --browser-executable=/usr/bin/google-chrome" },
+  "dependencies": { "remotion": "^4", "@remotion/cli": "^4", "react": "^19", "react-dom": "^19" } }
