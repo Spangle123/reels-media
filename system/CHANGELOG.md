@@ -1,5 +1,10 @@
 # Changelog: story_reel generator
 
+## v2.0.0 (2026-12-12): story_reel2.py (v1 kept)
+- Stickman characters with 13 actions (walk/run in, talk, point, shrug, laugh, celebrate, sad, fall, think, wave, exit), sets (city/office/stage), props (drop/pop/fly/rain/spin), fx overlays (stamp + screen shake, counter, chart, title), kinetic word captions from Parakeet timings, flash + camera punch on cuts.
+- Original synthesized SFX (sfx.py: whoosh, impact, pop, riser, ding, tick, glitch) placed on visual events; original music beds (music.py).
+- Why: owner feedback ("boring presentation") + data (>50% 3-s skip, 9–31% avg watch).
+
 ## v1.1.0 (2026-12-11)
 - Owner feedback "needs more animation": word-by-word kinetic text, an emoji icon per beat (bounce in + float), alternating slide/zoom/rise entrances, whip exits, a slow camera push per scene, accent wipe on every other cut, drifting background particles.
 - Number scenes auto-size so long figures stay in the safe zone. Smaller "versus" layout so it doesn't collide with captions.

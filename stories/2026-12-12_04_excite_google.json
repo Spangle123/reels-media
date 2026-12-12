@@ -1,0 +1,11 @@
+{"slug":"04_excite_google","accent":"#4C8DFF","set":"city","seed":21,
+ "cast":{"A":{"label":"GOOGLE FOUNDERS","color":"#34A853","x":300},
+         "B":{"label":"EXCITE CEO","color":"#FF7A00","x":780,"flip":true,"tie":true}},
+ "beats":[
+ {"say":"Google once tried to sell itself for under a million dollars.","act":{"A":["wave"],"B":["idle"]},"prop":{"emoji":"🔍","do":"pop","x":540,"y":560},"hot":["google","million"]},
+ {"say":"In 1999, its founders offered it to Excite, a bigger search engine.","set":"office","act":{"A":["walk_in","talk"],"B":["think"]},"hot":["excite","1999"]},
+ {"say":"Excite's CEO said a million was too much.","act":{"B":["shrug"],"A":["sad"]},"fx":{"type":"stamp","text":"NO."},"hot":["too","much"]},
+ {"say":"So the price dropped to seven hundred fifty thousand.","act":{"A":["talk"],"B":["think"]},"fx":{"type":"number","from":1000000,"to":750000,"prefix":"$","label":"NEW PRICE"},"hot":["seven","hundred","fifty","thousand"]},
+ {"say":"He still said no.","act":{"B":["point"],"A":["exit"]},"fx":{"type":"stamp","text":"NO. AGAIN."},"hot":["still","no"]},
+ {"say":"Today, Google is one of the most valuable companies on Earth.","set":"stage","act":{"A":["celebrate"]},"prop":{"emoji":"💸","do":"rain"},"hot":["valuable"]},
+ {"say":"Would you have paid it? Comment below.","act":{"A":["point"],"B":["shrug"]},"fx":{"type":"title","text":"COMMENT ↓"},"hot":["comment"]}]}

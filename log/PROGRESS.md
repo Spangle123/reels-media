@@ -3,15 +3,15 @@
 | KPI | Target | Current | As of |
 |---|---|---|---|
 | Revenue | sustainable profit | **$0** (no offer live yet) | 2026-12-11 19:10 ET |
-| Followers | 100,000 | **0** | 2026-12-11 19:05 ET |
-| Organic views (all reels) | 1,000,000 | **7** | 2026-12-11 19:05 ET (reel 1 at ~30 min) |
-| Reels published | 3/day | 1 (2 queued) | 2026-12-11 |
+| Followers | 100,000 | **0** | 2026-12-12 07:48 ET |
+| Organic views (all reels) | 1,000,000 | **153** (116 + 37) | 2026-12-12 07:48 ET |
+| Reels published | 3/day | 2 (+1 queued 12:30, +3 v2 today) | 2026-12-12 |
 | Cost to date | minimise | **$0** | 2026-12-11 |
 
 ## Revenue funnel status
 1. ✅ Free lead magnet built: `docs/billion-dollar-mistakes-starter-pack.pdf` (3 sourced cases + 7 rules).
 2. ✅ Link-in-bio page built: `docs/index.html`. ⏳ Needs Kiara to enable GitHub Pages (Settings → Pages → main /docs), then add the link to the bio.
-3. ⏳ Waitlist via Instagram DM keyword "PLAYBOOK" (replies through Windsor `reply_to_message` within 24h).
+3. ⏳ Waitlist via **comment** keyword "PLAYBOOK" (Windsor can't read DMs: missing messaging permission).
 4. ⏳ Paid product: "The Billion-Dollar Mistakes Playbook" ($9–19). Build once 50+ waitlist DMs or about 1K followers. Needs Kiara's approval for the sales platform.
 5. ⏳ Affiliates (business books/tools): after 1K followers, with disclosure.
 
@@ -20,4 +20,5 @@
 - Windsor plan serves cached stats (no on-demand refresh). Fine for 24h/72h checks.
 
 ## Log
+- 2026-12-12: first data: >50% 3-s skip on both reels, avg watch 9–31% → moved to v2 stickman style, 20–25 s; 3 hook tests in production.
 - 2026-12-11: niche chosen, pipeline built, brand built (logo, covers, bio approved), reel 1 posted 18:34 ET, reels 2–3 queued with music + covers, starter pack + landing page built.

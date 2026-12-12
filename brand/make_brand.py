@@ -37,6 +37,9 @@ EPISODES = [
     {"n": 1, "slug": "01_blockbuster_netflix", "accent": "#E50914", "icon": "📼", "kicker": "THEY SAID NO TO", "title": "NETFLIX", "sub": "for $50 million"},
     {"n": 2, "slug": "02_kodak_digital_camera", "accent": "#FFB800", "icon": "📸", "kicker": "KODAK INVENTED THE DIGITAL CAMERA", "title": "THEN WENT\nBANKRUPT", "sub": "1975 → 2012"},
     {"n": 3, "slug": "03_microsoft_dos_deal", "accent": "#2BA8FF", "icon": "💾", "kicker": "THE $75,000 DEAL", "title": "THAT BUILT\nMICROSOFT", "sub": "Gates sold what he didn't own yet"},
+    {"n": 4, "slug": "04_excite_google", "accent": "#34A853", "icon": "🔍", "kicker": "THEY SAID NO TO", "title": "GOOGLE\nFOR $750K", "sub": "Excite, 1999"},
+    {"n": 5, "slug": "05_ron_wayne_apple", "accent": "#FFC83D", "icon": "🍎", "kicker": "HE SOLD 10% OF APPLE", "title": "FOR $800", "sub": "Ron Wayne, 1976"},
+    {"n": 6, "slug": "06_yahoo_microsoft", "accent": "#7B2FFF", "icon": "💰", "kicker": "WOULD YOU SAY NO TO", "title": "$44.6\nBILLION?", "sub": "Yahoo did. 2008"},
 ]
 
 

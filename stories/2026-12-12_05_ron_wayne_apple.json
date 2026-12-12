@@ -1,0 +1,11 @@
+{"slug":"05_ron_wayne_apple","accent":"#FFC83D","set":"stage","seed":33,
+ "cast":{"A":{"label":"RON WAYNE","color":"#FFC83D","x":300,"tie":true},
+         "B":{"label":"JOBS & WOZ","color":"#9AA3B2","x":780,"flip":true}},
+ "beats":[
+ {"say":"Eight hundred dollars. That's what one man sold ten percent of Apple for.","act":{"A":["shrug"],"B":["idle"]},"fx":{"type":"title","text":"$800 = 10% OF APPLE"},"hot":["eight","hundred","ten","percent","apple"]},
+ {"say":"In 1976, Ron Wayne co-founded Apple with Steve Jobs and Steve Wozniak.","set":"office","act":{"A":["walk_in","talk"],"B":["wave"]},"prop":{"emoji":"🍎","do":"spin","x":540,"y":560},"hot":["1976","apple"]},
+ {"say":"He got ten percent. The two Steves split the rest.","act":{"A":["celebrate"],"B":["talk"]},"fx":{"type":"title","text":"10%"},"hot":["ten","percent"]},
+ {"say":"Twelve days later, worried about the risk, he sold it back for eight hundred dollars.","act":{"A":["think","shrug"],"B":["point"]},"fx":{"type":"number","from":0,"to":800,"prefix":"$","label":"SOLD BACK"},"hot":["twelve","days","eight","hundred"]},
+ {"say":"Later he took fifteen hundred more to give up any claim.","act":{"A":["sad","exit"]},"fx":{"type":"number","from":0,"to":1500,"prefix":"+$","label":"TO WALK AWAY"},"hot":["fifteen","hundred"]},
+ {"say":"Today, that ten percent could be worth hundreds of billions.","set":"city","act":{"B":["celebrate"]},"prop":{"emoji":"💸","do":"rain"},"hot":["hundreds","billions"]},
+ {"say":"Would you have held on? Comment below.","act":{"B":["point"]},"fx":{"type":"title","text":"COMMENT ↓"},"hot":["comment"]}]}

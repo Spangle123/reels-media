@@ -1,5 +1,13 @@
 # Learnings log (newest first)
 
+## 2026-12-12: first real data (early, not yet age-matched)
+- **Evidence** (Windsor, read 07:48 ET; reel 1 at ~18 h, reel 2 at ~11 h):
+  - Reel 1 (Netflix, 38.6 s, no music): 116 views, reach 103, avg watch 12.0 s (31%), 3-s skip rate 52.4%, 0 likes/comments/shares/saves.
+  - Reel 2 (Kodak, 42.2 s, music + cover): 37 views, reach 37, avg watch 3.8 s (9%), skip rate 52.8%, 0 engagement.
+- **Read:** more than half of viewers swipe away in the first 3 seconds on both reels → the hook/first frame is the main problem; viewers who stay leave well before the payoff → too long, too slow. Matches Kiara's feedback ("boring presentation"). n=2 and tiny samples, so directional only.
+- **Decision:** switch production to **v2 stickman cartoon** style (characters act the story, kinetic captions, SFX, 20–25 s). Today's 3 slots test hooks inside v2: claim hook (Excite), number-first (Ron Wayne), question (Yahoo).
+- **Ops finding:** Windsor cannot read Instagram DMs (missing messaging permission) → the waitlist CTA moves to "comment PLAYBOOK".
+
 ## 2026-12-11: baseline batch
 - **Evidence: none yet.** Reel 1 posted 18:34 ET to an account with 0 followers. Reels 2–3 queued. No metrics exist, so nothing is concluded.
 - **Owner feedback (qualitative, not data):** v1.0 lacked motion → v1.1 added word-by-word text, emoji icons, whip/zoom transitions, a camera push and particles. Also: attention spans are short, so the next batch tests 20–30 s.

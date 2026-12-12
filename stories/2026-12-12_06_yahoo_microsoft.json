@@ -1,0 +1,11 @@
+{"slug":"06_yahoo_microsoft","accent":"#7B2FFF","set":"stage","seed":47,
+ "cast":{"A":{"label":"YAHOO","color":"#7B2FFF","x":300},
+         "B":{"label":"MICROSOFT","color":"#00A4EF","x":780,"flip":true,"tie":true}},
+ "beats":[
+ {"say":"Would you say no to forty four billion dollars? Yahoo did.","act":{"A":["shrug"],"B":["idle"]},"fx":{"type":"title","text":"$44.6B?"},"hot":["forty","four","billion","yahoo"]},
+ {"say":"In 2008, Microsoft offered to buy Yahoo for forty four point six billion.","set":"office","act":{"B":["walk_in","talk"],"A":["think"]},"prop":{"emoji":"💰","do":"drop","x":540,"y":600},"hot":["2008","microsoft","billion"]},
+ {"say":"Yahoo's board said the offer undervalued the company.","act":{"A":["laugh"],"B":["shrug"]},"fx":{"type":"stamp","text":"NO."},"hot":["undervalued"]},
+ {"say":"So Microsoft walked away.","act":{"B":["exit"],"A":["celebrate"]},"hot":["walked","away"]},
+ {"say":"In 2017, Verizon bought Yahoo's core business for about four and a half billion.","set":"city","act":{"A":["sad"]},"fx":{"type":"title","text":"$4.5B"},"hot":["2017","verizon","four","half","billion"]},
+ {"say":"About a tenth of Microsoft's offer.","act":{"A":["fall"]},"fx":{"type":"chart","dir":"down","label":"YAHOO'S PRICE","end":"−90%"},"hot":["tenth"]},
+ {"say":"Would you have sold? Comment below.","set":"stage","act":{"B":["wave"]},"fx":{"type":"title","text":"COMMENT ↓"},"hot":["comment"]}]}
