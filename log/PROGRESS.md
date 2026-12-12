@@ -3,8 +3,8 @@
 | KPI | Target | Current | As of |
 |---|---|---|---|
 | Revenue | sustainable profit | **$0** (no offer live yet) | 2026-12-11 19:10 ET |
-| Followers | 100,000 | **0** | 2026-12-12 07:48 ET |
-| Organic views (all reels) | 1,000,000 | **153** (116 + 37) | 2026-12-12 07:48 ET |
+| Followers | 100,000 | **0** | 2026-12-12 12:35 ET |
+| Organic views (all reels) | 1,000,000 | **315** (116 + 57 + 142 + 0) | 2026-12-12 12:35 ET |
 | Reels published | 3/day | 2 (+1 queued 12:30, +3 v2 today) | 2026-12-12 |
 | Cost to date | minimise | **$0** | 2026-12-11 |
 

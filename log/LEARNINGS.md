@@ -1,5 +1,10 @@
 # Learnings log (newest first)
 
+## 2026-12-12 12:35: first v2 signal (early, not age-matched)
+- Reel 4 (v2 stickman, 20.6 s) at ~4.4 h: **142 views, reach 118, avg watch 10.0 s (49% of length), 3-s skip 30.5%, 1 like**, already more views than reel 1 (v1) had at 18 h.
+- v1 at a later age: reel 1 116 views, 31% watch, 52% skip; reel 2 57 views, 63% skip.
+- Directional only (n=1 per style, different ages), but skip rate fell ~20 points and watch % rose sharply with the cartoon style + shorter length. Confirm at 24 h before promoting.
+
 ## 2026-12-12: first real data (early, not yet age-matched)
 - **Evidence** (Windsor, read 07:48 ET; reel 1 at ~18 h, reel 2 at ~11 h):
   - Reel 1 (Netflix, 38.6 s, no music): 116 views, reach 103, avg watch 12.0 s (31%), 3-s skip rate 52.4%, 0 likes/comments/shares/saves.
