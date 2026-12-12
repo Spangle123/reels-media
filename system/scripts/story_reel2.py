@@ -3,7 +3,9 @@
 moving sets, original SFX + music. HyperFrames (HTML+GSAP) render. v1 (story_reel.py) stays untouched.
 
 Usage: python3 story_reel2.py story.json -o outdir [--voice am_michael] [--speed 1.18] [--music tension|phonk|clock]
-Story JSON (v2):
+Story JSON (v2). Optional top-level "theme": night (default) | paper (hand-drawn notebook) | neon (synthwave glow).
+Per beat also: "bubble": {"A": "NO."} (short reactions/numbers only, never invented quotes of real people), "zoom": "B" (camera push on a character).
+Actions also: meet (walk toward the other + handshake).
 { "slug": "...", "accent": "#E50914", "set": "city",
   "cast": {"A": {"label": "NETFLIX", "color": "#E50914", "x": 300, "tie": true},
            "B": {"label": "BLOCKBUSTER CEO", "color": "#1F5BFF", "x": 780, "flip": true}},
@@ -100,6 +102,14 @@ def act(cid, name, t, d, c, rnd):
     elif name == "wave":
         to(J(".arm.r"), {"rotation": -160}, t, .15); to(J(".arm.r .fore"), {"rotation": -30}, t, .15)
         to(J(".arm.r .fore"), {"rotation": 30}, t + .15, .2, "sine.inOut", f",yoyo:true,repeat:{rep(.4)}")
+    elif name == "meet":
+        side = -1 if c.get("flip") else 1
+        to(F, {"x": 85 * side}, t, .45, "power2.out")
+        n = 3
+        to(J(".leg.l"), {"rotation": 22}, t, .15, "sine.inOut", f",yoyo:true,repeat:{n}")
+        to(J(".leg.r"), {"rotation": -22}, t, .15, "sine.inOut", f",yoyo:true,repeat:{n}")
+        to(J(".arm.r"), {"rotation": -80}, t + .4, .15); to(J(".arm.r .fore"), {"rotation": -10}, t + .4, .15)
+        to(J(".arm.r"), {"rotation": -70}, t + .55, .12, "sine.inOut", f",yoyo:true,repeat:{rep(.24)}")
     else:  # idle breathing
         to(J(".torso"), {"rotation": 2}, t, .6, "sine.inOut", f",yoyo:true,repeat:{rep(1.2)}")
     return out
@@ -171,6 +181,11 @@ def set_html(i, name, s, d, accent, rnd):
 
 
 CSS = """
+@font-face{font-family:'Permanent Marker';src:url(assets/fonts/pm.woff2) format('woff2')}
+@font-face{font-family:'Bangers';src:url(assets/fonts/bangers.woff2) format('woff2')}
+.bubble{position:absolute;transform:translate(-50%,-100%);background:#fff;color:#111;border:6px solid #111;border-radius:40px;padding:14px 30px;
+ font-family:'Bangers',sans-serif;font-size:74px;letter-spacing:.02em;white-space:nowrap}
+.bubble::after{content:"";position:absolute;left:50%;bottom:-34px;border:18px solid transparent;border-top:20px solid #111;transform:translateX(-50%)}
 *{margin:0;padding:0;box-sizing:border-box}html,body{width:1080px;height:1920px;overflow:hidden;background:#0b0b0d}
 #root{position:relative;width:1080px;height:1920px;overflow:hidden;font-family:Poppins,sans-serif;color:#fff}
 #cam{position:absolute;inset:0;transform-origin:50% 60%}
@@ -208,6 +223,38 @@ CSS = """
 #vig{position:absolute;inset:0;background:radial-gradient(75% 60% at 50% 50%,transparent 55%,rgba(0,0,0,.55))}
 #bar{position:absolute;left:0;top:0;height:12px;width:1080px;background:ACC;transform-origin:left center}
 """
+
+
+THEMES = {
+ "night": "",
+ "paper": """
+#root{background:#f6f1e3}
+.set .sky{background:#f6f1e3 !important;background-image:repeating-linear-gradient(0deg,transparent 0 58px,#9db7e8 58px 61px) !important}
+.set::after{content:"";position:absolute;left:120px;top:0;bottom:0;width:4px;background:#e57373}
+.bld,.win,.desk,.spot,.city{display:none}
+.floor{background:transparent !important;border-top:7px solid #1b1b1b !important;border-radius:0}
+.torso,.arm,.fore,.leg,.shin{background:#1b1b1b !important}
+.head{background:#f6f1e3 !important;border-color:#1b1b1b !important}.eye,.mouth{background:#1b1b1b !important}
+.cap{font-family:'Permanent Marker',sans-serif;color:#1b1b1b;-webkit-text-stroke:0;text-shadow:none;font-size:104px}
+.cap .hot{color:#1b1b1b;background:linear-gradient(transparent 35%,#ffe14d 35%,#ffe14d 85%,transparent 85%)}
+.stamp{background:#f6f1e3 !important;font-family:'Permanent Marker',sans-serif}
+.num,.ttl{font-family:'Permanent Marker',sans-serif;text-shadow:4px 4px 0 #1b1b1b33}.lbl,.end{color:#1b1b1b;text-shadow:none}
+#vig{background:radial-gradient(80% 65% at 50% 50%,transparent 60%,rgba(120,90,40,.25))}
+.bubble{border-color:#1b1b1b}
+""",
+ "neon": """
+#root{background:#07001a}
+.set .sky{background:radial-gradient(80% 50% at 50% 30%,#3a0a6b,#07001a 70%) !important}
+.bld{background:transparent !important;border:4px solid #ff2bd6 !important;box-shadow:0 0 18px #ff2bd6;background-image:none !important}
+.win{border-color:#00e5ff;background:#07001a;box-shadow:0 0 16px #00e5ff}.desk{background:#00e5ff;box-shadow:0 0 16px #00e5ff}
+.floor{background:#07001a !important;border-top:6px solid #ff2bd6 !important;box-shadow:0 -6px 30px #ff2bd6;
+ background-image:repeating-linear-gradient(90deg,#ff2bd655 0 4px,transparent 4px 120px),repeating-linear-gradient(0deg,#ff2bd655 0 4px,transparent 4px 90px) !important}
+.torso,.arm,.fore,.leg,.shin{background:#00e5ff !important;box-shadow:0 0 14px #00e5ff,0 0 4px #fff}
+.head{background:#07001a !important;border-color:#00e5ff !important;box-shadow:0 0 18px #00e5ff}.eye,.mouth{background:#00e5ff !important}
+.cap{-webkit-text-stroke:0;color:#fff;text-shadow:0 0 18px #ff2bd6,0 0 40px #ff2bd6,0 6px 0 #000}
+.cap .hot{color:#00e5ff;text-shadow:0 0 18px #00e5ff,0 0 40px #00e5ff}
+.num,.ttl{text-shadow:0 0 24px currentColor}
+"""}
 
 
 def chunks_from_words(words, hot_set):
@@ -270,6 +317,18 @@ def main():
                 if nm == "fall": sfx.append((s + k * seg + .35, "impact", .6))
                 if nm == "celebrate": sfx.append((s + k * seg, "ding", .35))
                 if nm == "laugh": sfx.append((s + k * seg, "pop", .3))
+        for cid, txt in (b.get("bubble") or {}).items():
+            if cid not in cast: continue
+            bx = cast[cid].get("x", 540) + (85 if cid in [k for k, v in (b.get("act") or {}).items() if "meet" in (v if isinstance(v, list) else [v])] and not cast[cid].get("flip") else 0)
+            bid = f"bb{i}{cid}"
+            divs.append(f'<div id="{bid}" class="bubble clip" data-start="{s+.15:.3f}" data-duration="{max(d-.15,.3):.3f}" data-track-index="7" data-layout-allow-overlap style="left:{bx}px;top:{GROUND-700}px">{E(txt)}</div>')
+            if i > 0 or s > 0: js.append(f'tl.fromTo("#{bid}", {{scale:0}}, {{scale:1,duration:.25,ease:"back.out(3)"}}, {s+.15:.3f});')
+            sfx.append((s + .15, "pop", .35))
+        if b.get("zoom") in cast:
+            zx = cast[b["zoom"]].get("x", 540); zy = GROUND - 420
+            js.append(f'tl.to("#cam", {{scale:1.55, transformOrigin:"{zx}px {zy}px", duration:.35, ease:"power3.out"}}, {s+.45:.3f});')
+            js.append(f'tl.to("#cam", {{scale:1, duration:.25, ease:"power2.in"}}, {s+d-.25:.3f});')
+            sfx.append((s + .45, "whoosh", .3))
         if b.get("prop"):
             h_, j_ = prop_html(i, b["prop"], s, d, rnd); divs.append(h_); js.extend(j_)
             sfx.append((s + (.45 if b["prop"].get("do") == "drop" else .05), {"drop": "impact", "fly": "whoosh", "rain": "ding"}.get(b["prop"].get("do"), "pop"), .4))
@@ -289,7 +348,12 @@ def main():
             js.append(f'tl.fromTo("#c{k}", {{scale:1.45,opacity:0,rotation:{rnd.uniform(-4,4):.1f}}}, {{scale:1,opacity:1,rotation:0,duration:.12,ease:"power3.out"}}, {s:.3f});')
         if any(h for _, h in toks) and s - last_pop > .6: sfx.append((s, "pop", .28)); last_pop = s
     subprocess.run(["cp", GSAP, f"{o}/hf/assets/gsap.min.js"], check=True)
-    css = CSS.replace("GROUND", str(GROUND)).replace("CAPY", str(CAP_Y)).replace("ACC", acc)
+    css = (CSS + THEMES.get(st.get("theme", "night"), "")).replace("GROUND", str(GROUND)).replace("CAPY", str(CAP_Y)).replace("ACC", acc)
+    os.makedirs(f"{o}/hf/assets/fonts", exist_ok=True)
+    for src, dst in [("permanent-marker/files/permanent-marker-latin-400-normal.woff2", "pm.woff2"), ("bangers/files/bangers-latin-400-normal.woff2", "bangers.woff2")]:
+        subprocess.run(["cp", os.path.join(TOOLS, "node_modules/@fontsource", src), f"{o}/hf/assets/fonts/{dst}"], check=True)
+    if st.get("theme") == "paper":  # hand-drawn "boiling line" jitter, 8 fps steps
+        js.append(f'tl.to("#cam", {{rotation:0.5, duration:0.125, ease:"steps(1)", yoyo:true, repeat:{int(total/0.125)}}}, 0);')
     page = f"""<!doctype html><html lang="en"><head><meta charset="UTF-8"/><meta name="viewport" content="width=1080, height=1920"/>
 <script src="assets/gsap.min.js"></script><style>{css}</style></head><body>
 <div id="root" data-composition-id="main" data-start="0" data-duration="{total:.3f}" data-width="1080" data-height="1920">
