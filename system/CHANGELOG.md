@@ -1,5 +1,8 @@
 # Changelog: story_reel generator
 
+## v2.1.0 (2026-12-12)
+- Themes: paper (hand-drawn notebook, Permanent Marker captions with highlighter, 8 fps line jitter) and neon (synthwave glow); speech bubbles (Bangers); reaction zoom; meet/handshake action. v1 retired from production.
+
 ## v2.0.0 (2026-12-12): story_reel2.py (v1 kept)
 - Stickman characters with 13 actions (walk/run in, talk, point, shrug, laugh, celebrate, sad, fall, think, wave, exit), sets (city/office/stage), props (drop/pop/fly/rain/spin), fx overlays (stamp + screen shake, counter, chart, title), kinetic word captions from Parakeet timings, flash + camera punch on cuts.
 - Original synthesized SFX (sfx.py: whoosh, impact, pop, riser, ding, tick, glitch) placed on visual events; original music beds (music.py).
