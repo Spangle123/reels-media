@@ -1,5 +1,12 @@
 # Changelog: story_reel generator
 
+## v3.0.0 (2026-12-12): story_reel3.py (v2 kept)
+- Owner feedback after comparing with top AI accounts: stickman looked amateur, captions covered the action.
+- Illustrated flat-cartoon characters (thick outlined limbs, faces with blinking eyes and emotive brows, hair styles, clothes, shoes), 1.28x size.
+- Full-bleed illustrated sets with parallax: city at dusk (3 building layers, sun, clouds, street, lamps), office (window view, shelves, plant, desk), boardroom (screen chart, table).
+- Small single-line captions at y=1345 (never over characters); fx band y 130–430 above the heads.
+- No paid AI video (owner chose no spending).
+
 ## v2.1.0 (2026-12-12)
 - Themes: paper (hand-drawn notebook, Permanent Marker captions with highlighter, 8 fps line jitter) and neon (synthwave glow); speech bubbles (Bangers); reaction zoom; meet/handshake action. v1 retired from production.
 

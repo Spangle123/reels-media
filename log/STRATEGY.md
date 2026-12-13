@@ -15,6 +15,8 @@ Priority: sustainable revenue > 100K real followers > 1M organic views. Never in
 5. **Publish** via Windsor `create_video_post` from the raw GitHub URL at ~11:30, 15:30 and 20:30 ET (`is_ai_generated: true`), per the approval rule in README.
 6. **Log** a row per reel (creative characteristics + cost) and append lessons to `LEARNINGS.md`.
 
+## Production style (from 2026-12-12 evening): v3 flat cartoon (`story_reel3.py`), posting paused until Kiara approves a sample
+
 ## Production style (from 2026-12-12)
 - **Animated only.** v1 slide style is retired (Kiara: "plain and boring"; data: 52–63% 3-s skip vs 31% for the stickman reel).
 - Engine: `system/scripts/story_reel2.py`. Rotate **themes** as the visual experiment variable: `night` (cinematic stickman), `paper` (hand-drawn notebook doodle), `neon` (synthwave glow). Use speech bubbles (reactions/numbers only, never invented quotes of real people), reaction zooms, meet/handshake, props, stamps, counters.

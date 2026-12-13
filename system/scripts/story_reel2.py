@@ -27,6 +27,7 @@ TOOLS = os.environ.get("REELS_TOOLS", os.path.expanduser("~/reels-tools"))
 GSAP = os.path.join(TOOLS, "node_modules", "gsap", "dist", "gsap.min.js")
 E = html.escape
 W, H, GROUND, CAP_Y = 1080, 1920, 1170, 1390
+BUBBLE_UP = 700
 
 
 # ---------------- stickman ----------------
@@ -321,7 +322,7 @@ def main():
             if cid not in cast: continue
             bx = cast[cid].get("x", 540) + (85 if cid in [k for k, v in (b.get("act") or {}).items() if "meet" in (v if isinstance(v, list) else [v])] and not cast[cid].get("flip") else 0)
             bid = f"bb{i}{cid}"
-            divs.append(f'<div id="{bid}" class="bubble clip" data-start="{s+.15:.3f}" data-duration="{max(d-.15,.3):.3f}" data-track-index="7" data-layout-allow-overlap style="left:{bx}px;top:{GROUND-700}px">{E(txt)}</div>')
+            divs.append(f'<div id="{bid}" class="bubble clip" data-start="{s+.15:.3f}" data-duration="{max(d-.15,.3):.3f}" data-track-index="7" data-layout-allow-overlap style="left:{bx}px;top:{GROUND-BUBBLE_UP}px">{E(txt)}</div>')
             if i > 0 or s > 0: js.append(f'tl.fromTo("#{bid}", {{scale:0}}, {{scale:1,duration:.25,ease:"back.out(3)"}}, {s+.15:.3f});')
             sfx.append((s + .15, "pop", .35))
         if b.get("zoom") in cast:
