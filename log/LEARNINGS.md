@@ -20,3 +20,8 @@
   1. 20–30 s beats 38–50 s on watch% without losing shares.
   2. Number-first hooks ("$50M…") hold better than claim hooks.
   3. A question CTA ("would you have bought it?") drives comments.
+
+## 2026-12-13 — pivot to "What if…" + v3 cartoon engine
+- Kiara approved the v3 illustrated-cartoon look over v2 stickmen and asked for more interesting "what if…" topics. What-if is now the main series.
+- Bug fixed: fx text (big numbers/titles) sat inside the zoom camera, so zoom-in beats cropped it ("$1M IN 12 DAYS" clipped). fx layer now renders outside the camera in story_reel2.py (used by v3).
+- Process: kill renders by exact PID, never `pgrep -f` pattern (it killed the batch runner).
