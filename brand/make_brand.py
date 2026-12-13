@@ -40,6 +40,8 @@ EPISODES = [
     {"n": 4, "slug": "04_excite_google", "accent": "#34A853", "icon": "🔍", "kicker": "THEY SAID NO TO", "title": "GOOGLE\nFOR $750K", "sub": "Excite, 1999"},
     {"n": 5, "slug": "05_ron_wayne_apple", "accent": "#FFC83D", "icon": "🍎", "kicker": "HE SOLD 10% OF APPLE", "title": "FOR $800", "sub": "Ron Wayne, 1976"},
     {"n": 6, "slug": "06_yahoo_microsoft", "accent": "#7B2FFF", "icon": "💰", "kicker": "WOULD YOU SAY NO TO", "title": "$44.6\nBILLION?", "sub": "Yahoo did. 2008"},
+    {"n": 7, "slug": "08_whatif_dollar_per_second", "accent": "#2EBD59", "icon": "⏱️", "kicker": "WHAT IF YOU EARNED", "title": "$1 EVERY\nSECOND?", "sub": "the billion-dollar math"},
+    {"n": 8, "slug": "09_whatif_print_money", "accent": "#7E57C2", "icon": "🖨️", "kicker": "WHAT IF A COUNTRY", "title": "PRINTED\nMONEY?", "sub": "Zimbabwe tried it. 2008"},
 ]
 
 

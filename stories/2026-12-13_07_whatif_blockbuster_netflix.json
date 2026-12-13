@@ -1,0 +1,11 @@
+{"slug":"07_whatif_blockbuster_netflix","accent":"#E50914","set":"city","seed":71,
+ "cast":{"A":{"label":"NETFLIX","color":"#E50914","x":320,"shirt":"#E50914","pants":"#263238","hair":"#4E342E","hairstyle":"short","skin":"#F1C27D"},
+         "B":{"label":"BLOCKBUSTER","color":"#1F4FD1","x":760,"flip":true,"tie":true,"shirt":"#1F4FD1","pants":"#1C1C2E","hair":"#9E9E9E","hairstyle":"bald","skin":"#E0AC69"}},
+ "beats":[
+ {"say":"What if Blockbuster had said yes to Netflix?","act":{"A":["wave"],"B":["think"]},"fx":{"type":"title","text":"WHAT IF…?"},"hot":["blockbuster","netflix","yes"]},
+ {"say":"In 2000, Netflix offered itself to Blockbuster for fifty million dollars.","set":"office","act":{"A":["meet","talk"],"B":["meet"]},"bubble":{"A":"$50M?"},"hot":["2000","fifty","million"]},
+ {"say":"In real life, Blockbuster said no.","act":{"B":["laugh"],"A":["sad"]},"zoom":"B","bubble":{"B":"NO."},"hot":["no"]},
+ {"say":"But imagine it said yes. Blockbuster owns streaming before anyone else.","set":"boardroom","act":{"B":["celebrate"],"A":["talk"]},"prop":{"emoji":"📺","do":"spin","x":540,"y":300},"hot":["imagine","yes","streaming"]},
+ {"say":"Maybe no bankruptcy in 2010. Maybe no streaming wars.","act":{"B":["wave"],"A":["shrug"]},"fx":{"type":"title","text":"SAVED?"},"hot":["maybe","bankruptcy"]},
+ {"say":"Instead, Blockbuster went bankrupt, and Netflix became a giant.","set":"city","act":{"B":["fall"],"A":["celebrate"]},"prop":{"emoji":"💸","do":"rain"},"hot":["bankrupt","giant"]},
+ {"say":"Would Blockbuster have ruined Netflix? Comment below.","act":{"A":["point"]},"fx":{"type":"title","text":"COMMENT ↓"},"hot":["ruined","comment"]}]}

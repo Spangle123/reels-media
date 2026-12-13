@@ -359,8 +359,9 @@ def main():
 <script src="assets/gsap.min.js"></script><style>{css}</style></head><body>
 <div id="root" data-composition-id="main" data-start="0" data-duration="{total:.3f}" data-width="1080" data-height="1920">
 <div id="cam" class="clip" data-start="0" data-duration="{total:.3f}" data-track-index="0">
-{chr(10).join(d_ for d_ in divs if 'class="cap' not in d_)}
+{chr(10).join(d_ for d_ in divs if 'class="cap' not in d_ and 'class="fx clip' not in d_)}
 </div>
+{chr(10).join(d_ for d_ in divs if 'class="fx clip' in d_)}
 <div id="vig" class="clip" data-start="0" data-duration="{total:.3f}" data-track-index="8"></div>
 {chr(10).join(d_ for d_ in divs if 'class="cap' in d_)}
 <div id="flash" class="clip" data-start="0" data-duration="{total:.3f}" data-track-index="9"></div>

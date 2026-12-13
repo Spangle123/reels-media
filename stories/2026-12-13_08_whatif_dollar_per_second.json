@@ -1,0 +1,178 @@
+{
+"slug": "08_whatif_dollar_per_second",
+"accent": "#2EBD59",
+"set": "city",
+"seed": 83,
+"cast": {
+"A": {
+"label": "YOU",
+"color": "#2EBD59",
+"x": 400,
+"shirt": "#2EBD59",
+"pants": "#37474F",
+"hair": "#212121",
+"hairstyle": "cap",
+"skin": "#C68642"
+},
+"B": {
+"label": "BILLIONAIRE",
+"color": "#FFC83D",
+"x": 800,
+"flip": true,
+"tie": true,
+"shirt": "#263238",
+"pants": "#111",
+"hair": "#BDBDBD",
+"hairstyle": "short",
+"skin": "#F1C27D"
+}
+},
+"beats": [
+{
+"say": "What if you earned one dollar every single second?",
+"act": {
+"A": [
+"wave"
+],
+"B": [
+"idle"
+]
+},
+"fx": {
+"type": "title",
+"text": "$1 EVERY SECOND"
+},
+"hot": [
+"dollar",
+"second"
+]
+},
+{
+"say": "Even while you sleep. That's eighty six thousand four hundred dollars a day.",
+"set": "office",
+"act": {
+"A": [
+"celebrate"
+],
+"B": [
+"think"
+]
+},
+"fx": {
+"type": "number",
+"from": 0,
+"to": 86400,
+"prefix": "$",
+"label": "PER DAY"
+},
+"prop": {
+"emoji": "💵",
+"do": "rain"
+},
+"hot": [
+"sleep",
+"eighty",
+"six",
+"thousand"
+]
+},
+{
+"say": "You'd be a millionaire in under twelve days.",
+"act": {
+"A": [
+"celebrate"
+],
+"B": [
+"shrug"
+]
+},
+"fx": {
+"type": "title",
+"text": "$1M IN 12 DAYS"
+},
+"hot": [
+"millionaire",
+"twelve"
+]
+},
+{
+"say": "Now try reaching one billion.",
+"set": "boardroom",
+"act": {
+"A": [
+"think"
+],
+"B": [
+"laugh"
+]
+},
+"fx": {
+"type": "title",
+"text": "$1 BILLION?"
+},
+"hot": [
+"billion"
+]
+},
+{
+"say": "At a dollar a second, nonstop, it would take almost thirty two years.",
+"act": {
+"A": [
+"sad"
+],
+"B": [
+"point"
+]
+},
+"zoom": "A",
+"fx": {
+"type": "number",
+"from": 0,
+"to": 32,
+"suffix": " YEARS",
+"label": "NONSTOP"
+},
+"hot": [
+"thirty",
+"two",
+"years"
+]
+},
+{
+"say": "That's how big a billion really is.",
+"set": "city",
+"act": {
+"A": [
+"shrug"
+],
+"B": [
+"celebrate"
+]
+},
+"prop": {
+"emoji": "🤯",
+"do": "pop",
+"x": 540,
+"y": 300
+},
+"hot": [
+"billion"
+]
+},
+{
+"say": "How long would you keep going? Comment below.",
+"act": {
+"A": [
+"point"
+]
+},
+"fx": {
+"type": "title",
+"text": "COMMENT ↓"
+},
+"hot": [
+"comment"
+]
+}
+]
+}

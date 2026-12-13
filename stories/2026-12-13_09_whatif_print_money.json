@@ -1,0 +1,11 @@
+{"slug":"09_whatif_print_money","accent":"#7E57C2","set":"city","seed":97,
+ "cast":{"A":{"label":"GOVERNMENT","color":"#607D8B","x":320,"tie":true,"shirt":"#455A64","pants":"#263238","hair":"#424242","hairstyle":"short","skin":"#8D5524"},
+         "B":{"label":"SHOPPER","color":"#43A047","x":770,"flip":true,"shirt":"#43A047","pants":"#3E2723","hair":"#5D4037","hairstyle":"long","skin":"#C68642"}},
+ "beats":[
+ {"say":"What if your country just printed unlimited money?","act":{"A":["celebrate"],"B":["think"]},"fx":{"type":"title","text":"PRINT MORE?"},"prop":{"emoji":"💵","do":"rain"},"hot":["unlimited","money"]},
+ {"say":"Everyone gets rich, right? Zimbabwe printed money nonstop. Here's what happened.","set":"office","act":{"A":["talk"],"B":["shrug"]},"hot":["rich","zimbabwe","nonstop"]},
+ {"say":"By late 2008, prices were doubling about every day.","act":{"B":["sad"],"A":["shrug"]},"fx":{"type":"title","text":"PRICES ×2 EVERY DAY"},"prop":{"emoji":"🍞","do":"pop","x":770,"y":560},"hot":["2008","doubling","every","day"]},
+ {"say":"Bread that cost one price today cost double tomorrow.","act":{"B":["sad"]},"zoom":"B","bubble":{"B":"?!"},"hot":["double","tomorrow"]},
+ {"say":"In 2009, the country printed a one hundred trillion dollar note.","set":"boardroom","act":{"A":["wave"],"B":["think"]},"fx":{"type":"title","text":"100 TRILLION"},"hot":["2009","hundred","trillion"]},
+ {"say":"People stopped using it. The Zimbabwe dollar was scrapped.","set":"city","act":{"A":["fall"],"B":["point"]},"fx":{"type":"stamp","text":"SCRAPPED"},"hot":["stopped","scrapped"]},
+ {"say":"So would you print more money? Comment below.","act":{"B":["point"]},"fx":{"type":"title","text":"COMMENT ↓"},"hot":["comment"]}]}
