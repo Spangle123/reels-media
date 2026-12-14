@@ -1,0 +1,180 @@
+{
+"slug": "11_whatif_skip_coffee",
+"accent": "#2EBD59",
+"set": "office",
+"seed": 111,
+"cast": {
+"A": {
+"label": "YOU",
+"color": "#2EBD59",
+"x": 380,
+"shirt": "#2EBD59",
+"pants": "#37474F",
+"hair": "#212121",
+"hairstyle": "cap",
+"skin": "#C68642"
+},
+"B": {
+"label": "FUTURE YOU",
+"color": "#FFC83D",
+"x": 800,
+"flip": true,
+"shirt": "#6D4C41",
+"pants": "#263238",
+"hair": "#E0E0E0",
+"hairstyle": "short",
+"skin": "#C68642"
+}
+},
+"beats": [
+{
+"say": "What if you skipped your five dollar coffee every day for forty years?",
+"act": {
+"A": [
+"think"
+],
+"B": [
+"idle"
+]
+},
+"fx": {
+"type": "title",
+"text": "SKIP $5 COFFEE?"
+},
+"prop": {
+"emoji": "☕",
+"do": "pop",
+"x": 540,
+"y": 560
+},
+"hot": [
+"five",
+"dollar",
+"coffee",
+"forty"
+]
+},
+{
+"say": "That's over eighteen hundred dollars a year.",
+"act": {
+"A": [
+"shrug"
+],
+"B": [
+"point"
+]
+},
+"fx": {
+"type": "number",
+"from": 0,
+"to": 1825,
+"prefix": "$",
+"label": "PER YEAR"
+},
+"hot": [
+"eighteen",
+"hundred"
+]
+},
+{
+"say": "Hide it in a piggy bank, and after forty years you'd have seventy three thousand.",
+"act": {
+"A": [
+"celebrate"
+],
+"B": [
+"think"
+]
+},
+"fx": {
+"type": "number",
+"from": 0,
+"to": 73000,
+"prefix": "$",
+"label": "PIGGY BANK"
+},
+"prop": {
+"emoji": "🐷",
+"do": "drop"
+},
+"hot": [
+"piggy",
+"seventy",
+"three",
+"thousand"
+]
+},
+{
+"say": "But invest it, and say it grows seven percent a year.",
+"act": {
+"A": [
+"think"
+],
+"B": [
+"point"
+]
+},
+"set": "boardroom",
+"fx": {
+"type": "chart",
+"label": "7% A YEAR",
+"end": "📈"
+},
+"hot": [
+"invest",
+"seven",
+"percent"
+]
+},
+{
+"say": "You'd have about three hundred sixty four thousand dollars.",
+"act": {
+"A": [
+"laugh"
+],
+"B": [
+"celebrate"
+]
+},
+"zoom": "B",
+"fx": {
+"type": "number",
+"from": 0,
+"to": 364000,
+"prefix": "$",
+"label": "INVESTED"
+},
+"prop": {
+"emoji": "💰",
+"do": "rain"
+},
+"hot": [
+"three",
+"hundred",
+"sixty",
+"four"
+]
+},
+{
+"say": "Same coffee money, five times more. Would you skip it? Comment below.",
+"act": {
+"A": [
+"point"
+],
+"B": [
+"wave"
+]
+},
+"set": "city",
+"fx": {
+"type": "title",
+"text": "COMMENT ↓"
+},
+"hot": [
+"five",
+"times",
+"comment"
+]
+}
+]
+}

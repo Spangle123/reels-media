@@ -1,0 +1,165 @@
+{
+"slug": "10_whatif_million_a_day",
+"accent": "#FFC83D",
+"set": "city",
+"seed": 101,
+"cast": {
+"A": {
+"label": "YOU",
+"color": "#FFC83D",
+"x": 380,
+"shirt": "#FFC83D",
+"pants": "#37474F",
+"hair": "#3E2723",
+"hairstyle": "short",
+"skin": "#8D5524"
+},
+"B": {
+"label": "ACCOUNTANT",
+"color": "#4FC3F7",
+"x": 800,
+"flip": true,
+"tie": true,
+"shirt": "#1565C0",
+"pants": "#111",
+"hair": "#212121",
+"hairstyle": "bun",
+"skin": "#F1C27D"
+}
+},
+"beats": [
+{
+"say": "What if you spent a million dollars every single day, starting in year one?",
+"act": {
+"A": [
+"wave"
+],
+"B": [
+"idle"
+]
+},
+"fx": {
+"type": "title",
+"text": "$1M EVERY DAY"
+},
+"prop": {
+"emoji": "💸",
+"do": "rain"
+},
+"hot": [
+"million",
+"year",
+"one"
+]
+},
+{
+"say": "Every day, for over two thousand years.",
+"act": {
+"A": [
+"celebrate"
+],
+"B": [
+"think"
+]
+},
+"set": "office",
+"fx": {
+"type": "number",
+"from": 0,
+"to": 2025,
+"suffix": " YEARS",
+"label": "NONSTOP"
+},
+"hot": [
+"two",
+"thousand",
+"years"
+]
+},
+{
+"say": "That's about seven hundred forty thousand days.",
+"act": {
+"A": [
+"shrug"
+],
+"B": [
+"point"
+]
+},
+"fx": {
+"type": "number",
+"from": 0,
+"to": 740000,
+"label": "DAYS"
+},
+"hot": [
+"seven",
+"hundred",
+"forty",
+"thousand"
+]
+},
+{
+"say": "You'd have spent around seven hundred forty billion dollars.",
+"act": {
+"A": [
+"celebrate"
+],
+"B": [
+"laugh"
+]
+},
+"set": "boardroom",
+"fx": {
+"type": "number",
+"from": 0,
+"to": 740,
+"prefix": "$",
+"suffix": "B",
+"label": "SPENT"
+},
+"hot": [
+"billion"
+]
+},
+{
+"say": "And you still wouldn't reach one trillion.",
+"act": {
+"A": [
+"sad"
+],
+"B": [
+"point"
+]
+},
+"zoom": "A",
+"fx": {
+"type": "stamp",
+"text": "NOT $1 TRILLION"
+},
+"hot": [
+"trillion"
+]
+},
+{
+"say": "That's how big a trillion is. What would you buy first? Comment below.",
+"act": {
+"A": [
+"point"
+],
+"B": [
+"celebrate"
+]
+},
+"set": "city",
+"fx": {
+"type": "title",
+"text": "COMMENT ↓"
+},
+"hot": [
+"trillion",
+"comment"
+]
+}
+]
+}

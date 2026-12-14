@@ -42,6 +42,8 @@ EPISODES = [
     {"n": 6, "slug": "06_yahoo_microsoft", "accent": "#7B2FFF", "icon": "💰", "kicker": "WOULD YOU SAY NO TO", "title": "$44.6\nBILLION?", "sub": "Yahoo did. 2008"},
     {"n": 7, "slug": "08_whatif_dollar_per_second", "accent": "#2EBD59", "icon": "⏱️", "kicker": "WHAT IF YOU EARNED", "title": "$1 EVERY\nSECOND?", "sub": "the billion-dollar math"},
     {"n": 8, "slug": "09_whatif_print_money", "accent": "#7E57C2", "icon": "🖨️", "kicker": "WHAT IF A COUNTRY", "title": "PRINTED\nMONEY?", "sub": "Zimbabwe tried it. 2008"},
+    {"n": 9, "slug": "10_whatif_million_a_day", "accent": "#FFC83D", "icon": "💸", "kicker": "WHAT IF YOU SPENT $1M/DAY", "title": "SINCE\nYEAR 1?", "sub": "still not a trillion"},
+    {"n": 10, "slug": "11_whatif_skip_coffee", "accent": "#2EBD59", "icon": "☕", "kicker": "WHAT IF YOU SKIPPED", "title": "YOUR $5\nCOFFEE?", "sub": "for 40 years"},
 ]
 
 
