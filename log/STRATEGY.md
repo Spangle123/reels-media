@@ -36,3 +36,7 @@ Priority: sustainable revenue > 100K real followers > 1M organic views. Never in
 
 ## Experiment backlog (rotate through these)
 Length 20–25 s vs 35–45 s · hook types: number-first, question, "nobody talks about", POV · narration: male vs female voice, faster speed · structure: twist at end, "would you take this deal?" interactive, part 1/2 cliffhanger, top-3 list · visuals: chart-heavy vs icon-heavy, real-company colour vs house style · captions: pop vs karaoke vs big centre words · loop ending (last frame → first line).
+
+## Update 2026-12-14
+- Main format: "What if…" money/business series on the v3 cartoon engine, 2 a day (07:45 and 15:30 ET), ~18–20 s.
+- Next single-variable tests: length (≤18 s), personal-finance vs big-number topics, a "Part 2" cliffhanger CTA aimed at follows.

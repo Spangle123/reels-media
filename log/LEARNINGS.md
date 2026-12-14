@@ -25,3 +25,11 @@
 - Kiara approved the v3 illustrated-cartoon look over v2 stickmen and asked for more interesting "what if…" topics. What-if is now the main series.
 - Bug fixed: fx text (big numbers/titles) sat inside the zoom camera, so zoom-in beats cropped it ("$1M IN 12 DAYS" clipped). fx layer now renders outside the camera in story_reel2.py (used by v3).
 - Process: kill renders by exact PID, never `pgrep -f` pattern (it killed the batch runner).
+
+## 2026-12-14 — first what-if numbers (cached Windsor, not age-matched for #8)
+- #7 $1/second (v3, 19.4 s): 162 views, 31.6% 3-s skip, 12.4 s avg watch (~64%), 2 likes. Best views and watch time of any reel so far.
+- #8 print money (v3, 24.1 s): 132 views in ~16 h, 36.8% skip, 8.9 s avg (~37%).
+- Older v1 reels sit at 53–79% skip; v2 #4 at 30%. v3 + what-if holds the low skip rate and adds watch time.
+- Still 0 followers and 0 comments/shares/saves on every reel. The comment CTA isn't landing yet; test a stronger reason to follow (series numbering, "Part 2" cliffhanger).
+- Shorter is watched more fully: next test is #9 at 17.9 s.
+- Render note: "fall" leaves the character on the ground for later beats; avoid it mid-story. TTS numbers like "eighteen twenty five" transcribe as "$18. 25"; say "eighteen hundred".
