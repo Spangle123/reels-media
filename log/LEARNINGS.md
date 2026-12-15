@@ -33,3 +33,10 @@
 - Still 0 followers and 0 comments/shares/saves on every reel. The comment CTA isn't landing yet; test a stronger reason to follow (series numbering, "Part 2" cliffhanger).
 - Shorter is watched more fully: next test is #9 at 17.9 s.
 - Render note: "fall" leaves the character on the ground for later beats; avoid it mid-story. TTS numbers like "eighteen twenty five" transcribe as "$18. 25"; say "eighteen hundred".
+
+## 2026-12-15 snapshot
+- Reels 1–8 show the exact same numbers as yesterday (#7 still 162 views). Either they stopped getting views after day 1–2 or Windsor's insight data isn't refreshing; treat the older numbers as possibly stale.
+- #9 $1M/day (17.9 s): 130 views, 35.2% skip, 9.8 s avg (~55%), 2 likes. #10 coffee (20.8 s): 116 views at ~16 h, 41% skip, 8.3 s (~40%), 0 likes.
+- Ranking holds: big-number money what-ifs (#7, #9) beat personal-finance (#10) and history (#8). Still 0 followers/comments/shares/saves.
+- Today's test: #11 opens with a choice question ("$1M or a penny doubled?") to try to get the first comments.
+- Render notes: a white name-tag colour is unreadable on the white tag text; use a saturated colour.

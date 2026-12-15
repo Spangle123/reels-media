@@ -30,3 +30,6 @@
 ## 2026-12-14
 - Posted #009 "What if you spent $1M a day since year 1?" at 07:54 ET; #010 "What if you skipped your $5 coffee for 40 years?" scheduled 15:30 ET.
 - Stats snapshot in log/stats_snapshots.csv. Followers 0. Next daily run 07:43 ET 12-15.
+
+## 2026-12-15
+- Posted #011 "$1M today or a penny doubled for 30 days?" at 07:52 ET; #012 "$1 trillion stacked in $100 bills" scheduled 15:30 ET. Next daily run 07:43 ET 12-16.
