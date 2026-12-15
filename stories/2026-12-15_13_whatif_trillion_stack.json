@@ -1,0 +1,162 @@
+{
+"slug": "13_whatif_trillion_stack",
+"accent": "#00BFA5",
+"set": "city",
+"seed": 131,
+"cast": {
+"A": {
+"label": "YOU",
+"color": "#00BFA5",
+"x": 380,
+"shirt": "#00BFA5",
+"pants": "#37474F",
+"hair": "#3E2723",
+"hairstyle": "cap",
+"skin": "#8D5524"
+},
+"B": {
+"label": "ASTRONAUT",
+"color": "#29B6F6",
+"x": 800,
+"flip": true,
+"shirt": "#ECEFF1",
+"pants": "#B0BEC5",
+"hair": "#5D4037",
+"hairstyle": "short",
+"skin": "#F1C27D"
+}
+},
+"beats": [
+{
+"say": "What if you stacked one trillion dollars in hundred dollar bills?",
+"act": {
+"A": [
+"wave"
+],
+"B": [
+"idle"
+]
+},
+"fx": {
+"type": "title",
+"text": "$1 TRILLION STACK"
+},
+"prop": {
+"emoji": "💵",
+"do": "rain"
+},
+"hot": [
+"trillion",
+"hundred"
+]
+},
+{
+"say": "That's ten billion bills.",
+"act": {
+"A": [
+"shrug"
+],
+"B": [
+"point"
+]
+},
+"set": "office",
+"fx": {
+"type": "title",
+"text": "10 BILLION BILLS"
+},
+"hot": [
+"ten",
+"billion"
+]
+},
+{
+"say": "Each one is only about a tenth of a millimeter thick.",
+"act": {
+"A": [
+"think"
+],
+"B": [
+"talk"
+]
+},
+"fx": {
+"type": "title",
+"text": "0.11 MM EACH"
+},
+"hot": [
+"tenth",
+"millimeter"
+]
+},
+{
+"say": "Stacked up, the pile would be about six hundred eighty miles tall.",
+"act": {
+"A": [
+"celebrate"
+],
+"B": [
+"think"
+]
+},
+"set": "boardroom",
+"fx": {
+"type": "number",
+"from": 0,
+"to": 680,
+"suffix": " MILES",
+"label": "TALL"
+},
+"prop": {
+"emoji": "🚀",
+"do": "fly"
+},
+"hot": [
+"six",
+"hundred",
+"eighty",
+"miles"
+]
+},
+{
+"say": "The space station orbits about two hundred fifty miles up. Your money pile would pass it.",
+"act": {
+"A": [
+"laugh"
+],
+"B": [
+"sad"
+]
+},
+"zoom": "A",
+"fx": {
+"type": "stamp",
+"text": "PAST THE ISS"
+},
+"hot": [
+"space",
+"station",
+"pass"
+]
+},
+{
+"say": "What would you do with it? Comment below.",
+"act": {
+"A": [
+"point"
+],
+"B": [
+"wave"
+]
+},
+"set": "city",
+"fx": {
+"type": "title",
+"text": "COMMENT ↓"
+},
+"hot": [
+"comment"
+]
+}
+]
+}

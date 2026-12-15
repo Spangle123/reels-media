@@ -1,0 +1,175 @@
+{
+"slug": "12_whatif_penny_doubled",
+"accent": "#FF9F1C",
+"set": "city",
+"seed": 121,
+"cast": {
+"A": {
+"label": "YOU",
+"color": "#FF9F1C",
+"x": 380,
+"shirt": "#FF9F1C",
+"pants": "#37474F",
+"hair": "#212121",
+"hairstyle": "long",
+"skin": "#C68642"
+},
+"B": {
+"label": "BANKER",
+"color": "#4FC3F7",
+"x": 800,
+"flip": true,
+"tie": true,
+"shirt": "#263238",
+"pants": "#111",
+"hair": "#BDBDBD",
+"hairstyle": "bald",
+"skin": "#F1C27D"
+}
+},
+"beats": [
+{
+"say": "One million dollars today, or a penny that doubles every day for thirty days?",
+"act": {
+"A": [
+"think"
+],
+"B": [
+"point"
+]
+},
+"fx": {
+"type": "title",
+"text": "$1M OR 1¢?"
+},
+"prop": {
+"emoji": "🪙",
+"do": "pop",
+"x": 540,
+"y": 560
+},
+"hot": [
+"million",
+"penny",
+"doubles"
+]
+},
+{
+"say": "Most people grab the million.",
+"act": {
+"A": [
+"celebrate"
+],
+"B": [
+"shrug"
+]
+},
+"fx": {
+"type": "number",
+"from": 0,
+"to": 1000000,
+"prefix": "$",
+"label": "TODAY"
+},
+"prop": {
+"emoji": "💵",
+"do": "rain"
+},
+"hot": [
+"million"
+]
+},
+{
+"say": "After twenty days, the penny is only about five thousand dollars.",
+"act": {
+"A": [
+"laugh"
+],
+"B": [
+"sad"
+]
+},
+"set": "office",
+"fx": {
+"type": "number",
+"from": 0,
+"to": 5243,
+"prefix": "$",
+"label": "DAY 20"
+},
+"hot": [
+"twenty",
+"five",
+"thousand"
+]
+},
+{
+"say": "But it keeps doubling.",
+"act": {
+"A": [
+"think"
+],
+"B": [
+"point"
+]
+},
+"set": "boardroom",
+"fx": {
+"type": "chart",
+"label": "DOUBLING",
+"end": "×2"
+},
+"hot": [
+"doubling"
+]
+},
+{
+"say": "On day thirty, it's worth five point three seven million.",
+"act": {
+"A": [
+"sad"
+],
+"B": [
+"celebrate"
+]
+},
+"zoom": "B",
+"fx": {
+"type": "number",
+"from": 0,
+"to": 5368709,
+"prefix": "$",
+"label": "DAY 30"
+},
+"prop": {
+"emoji": "💰",
+"do": "rain"
+},
+"hot": [
+"thirty",
+"five",
+"million"
+]
+},
+{
+"say": "Which one would you pick? Comment below.",
+"act": {
+"A": [
+"point"
+],
+"B": [
+"wave"
+]
+},
+"set": "city",
+"fx": {
+"type": "title",
+"text": "COMMENT ↓"
+},
+"hot": [
+"pick",
+"comment"
+]
+}
+]
+}
