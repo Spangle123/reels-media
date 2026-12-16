@@ -40,3 +40,11 @@
 - Ranking holds: big-number money what-ifs (#7, #9) beat personal-finance (#10) and history (#8). Still 0 followers/comments/shares/saves.
 - Today's test: #11 opens with a choice question ("$1M or a penny doubled?") to try to get the first comments.
 - Render notes: a white name-tag colour is unreadable on the white tag text; use a saturated colour.
+
+## 2026-12-16 snapshot
+- Reels 1–10 show identical numbers to yesterday again. Every reel seems to stop at roughly 110–160 views after its first day (Instagram's first test batch to non-followers), or Windsor's insights aren't refreshing after day 1. Treat older numbers as possibly stale.
+- #11 penny (17.1 s, choice-question hook): 142 views, 40% skip, 9.3 s avg (~54%), 2 likes, 0 comments. The A-or-B question did NOT produce comments.
+- #12 trillion stack (18.6 s): 140 views at ~16 h, 40% skip, 7.8 s avg (~42%).
+- Every v3 reel lands in the 116–162 view band with 32–41% skip. The format is steady but nothing has broken out of the first batch; still 0 followers, 0 comments, 0 shares, 0 saves.
+- What would move it: more shares and saves (rewatchable or useful facts), stronger first-second visuals, and real trending audio added in the app (we can't do that through the API).
+- Render note: the × character renders poorly in stamps; use "21X".
