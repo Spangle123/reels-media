@@ -282,9 +282,11 @@ def main():
     ap = argparse.ArgumentParser(); ap.add_argument("story"); ap.add_argument("-o", "--out", required=True)
     ap.add_argument("--voice", default="am_michael"); ap.add_argument("--speed", type=float, default=1.18)
     ap.add_argument("--music", default="tension"); ap.add_argument("--no-render", action="store_true")
+    ap.add_argument("--gap", type=float, default=0.08); ap.add_argument("--tail", type=float, default=0.7)
+    ap.add_argument("--music-db", default="-17"); ap.add_argument("--punch", action="store_true", help="v4: slam-in hook at 0s + constant camera drift")
     a = ap.parse_args(); st = json.load(open(a.story)); o = os.path.abspath(a.out); os.makedirs(f"{o}/hf/assets", exist_ok=True)
     rnd = random.Random(st.get("seed", 11)); acc = st.get("accent", "#FFC83D")
-    wav = f"{o}/voice.wav"; times = v1.voice(st["beats"], wav, a.voice, a.speed, 0.08); total = times[-1][1] + 0.7
+    wav = f"{o}/voice.wav"; times = v1.voice(st["beats"], wav, a.voice, a.speed, a.gap); total = times[-1][1] + a.tail
     py = sys.executable
     subprocess.run([py, "-I", f"{HERE}/transcribe.py", wav, "-o", f"{o}/voice.words.json"], check=True, stdout=subprocess.DEVNULL)
     words = json.load(open(f"{o}/voice.words.json"))["words"]
@@ -303,6 +305,11 @@ def main():
         if b.get("set") and b["set"] != cur_set and i > 0:
             close_set(s); cur_set = b["set"]; set_start = s
         elif b.get("set") and i == 0: cur_set = b["set"]
+        if a.punch:  # v4: never a still frame — slow push every beat, hard slam + shake on the hook
+            if i == 0:
+                js.append('tl.fromTo("#cam", {scale:1.35,rotation:-3}, {scale:1,rotation:0,duration:.35,ease:"expo.out"}, 0);')
+                js.append('tl.fromTo("#cam", {x:-14}, {x:0,duration:.05,repeat:5,yoyo:true,ease:"none",immediateRender:false}, .3);')
+            js.append(f'tl.fromTo("#root", {{scale:1}}, {{scale:1.07,duration:{d:.3f},ease:"none",immediateRender:false}}, {s:.3f});')
         if i > 0:
             js.append(f'tl.fromTo("#flash", {{opacity:.5}}, {{opacity:0,duration:.16,ease:"power1.out",immediateRender:false}}, {s:.3f});')
             js.append(f'tl.fromTo("#cam", {{scale:1.14,rotation:{rnd.choice([-2,2])}}}, {{scale:1,rotation:0,duration:.45,ease:"expo.out",immediateRender:false}}, {s:.3f});')
@@ -384,7 +391,7 @@ window.__timelines["main"] = tl; tl.seek(0);
     env = {**os.environ, "PATH": f"{TOOLS}/node_modules/.bin:" + os.environ["PATH"]}
     subprocess.run(["hyperframes", "render", ".", "-o", f"{o}/motion.mp4"], cwd=f"{o}/hf", env=env, check=True, stdout=subprocess.DEVNULL)
     subprocess.run([py, "-I", f"{HERE}/finish.py", f"{o}/motion.mp4", "--voice", f"{o}/voice_sfx.wav", "--music", f"{o}/bed.wav",
-                    "--music-db", "-17", "-o", f"{o}/{st.get('slug','reel')}.mp4"], check=True)
+                    "--music-db", a.music_db, "-o", f"{o}/{st.get('slug','reel')}.mp4"], check=True)
 
 
 if __name__ == "__main__":

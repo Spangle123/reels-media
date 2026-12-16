@@ -1,0 +1,130 @@
+{
+"slug": "15_whatif_debt_chain_v4",
+"accent": "#42A5F5",
+"set": "city",
+"seed": 151,
+"cast": {
+"A": {
+"label": "YOU",
+"color": "#42A5F5",
+"x": 380,
+"shirt": "#42A5F5",
+"pants": "#37474F",
+"hair": "#5D4037",
+"hairstyle": "long",
+"skin": "#F1C27D"
+},
+"B": {
+"label": "SCIENTIST",
+"color": "#66BB6A",
+"x": 800,
+"flip": true,
+"shirt": "#FAFAFA",
+"pants": "#455A64",
+"hair": "#212121",
+"hairstyle": "bun",
+"skin": "#8D5524"
+}
+},
+"beats": [
+{
+"say": "This chain of dollar bills goes to the Sun and back twenty one times.",
+"act": {
+"A": [
+"celebrate"
+],
+"B": [
+"think"
+]
+},
+"fx": {
+"type": "stamp",
+"text": "SUN & BACK 21X"
+},
+"prop": {
+"emoji": "☀️",
+"do": "pop",
+"x": 540,
+"y": 420
+},
+"hot": [
+"Sun",
+"twenty",
+"one"
+]
+},
+{
+"say": "It's the U.S. national debt. About forty one trillion one dollar bills.",
+"act": {
+"A": [
+"shrug"
+],
+"B": [
+"point"
+]
+},
+"set": "office",
+"fx": {
+"type": "title",
+"text": "$41 TRILLION"
+},
+"prop": {
+"emoji": "💵",
+"do": "rain"
+},
+"hot": [
+"debt",
+"forty",
+"one",
+"trillion"
+]
+},
+{
+"say": "Each bill is six inches. End to end, almost four billion miles.",
+"act": {
+"A": [
+"think"
+],
+"B": [
+"talk"
+]
+},
+"set": "boardroom",
+"fx": {
+"type": "title",
+"text": "4 BILLION MILES"
+},
+"prop": {
+"emoji": "🚀",
+"do": "fly"
+},
+"hot": [
+"six",
+"four",
+"billion",
+"miles"
+]
+},
+{
+"say": "Send this to the friend who thinks a trillion isn't that much.",
+"act": {
+"A": [
+"point"
+],
+"B": [
+"laugh"
+]
+},
+"set": "city",
+"fx": {
+"type": "title",
+"text": "SEND THIS ↗"
+},
+"hot": [
+"send",
+"friend",
+"trillion"
+]
+}
+]
+}
