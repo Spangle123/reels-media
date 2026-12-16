@@ -40,3 +40,8 @@ Length 20–25 s vs 35–45 s · hook types: number-first, question, "nobody tal
 ## Update 2026-12-14
 - Main format: "What if…" money/business series on the v3 cartoon engine, 2 a day (07:45 and 15:30 ET), ~18–20 s.
 - Next single-variable tests: length (≤18 s), personal-finance vs big-number topics, a "Part 2" cliffhanger CTA aimed at follows.
+
+## Update 2026-12-16 — Kiara: "always change if they don't perform well"
+- Rule: a format that doesn't beat the best so far gets changed the next day. The baseline to beat is v3: 116–162 views, 32–41% 3-second skip, 40–64% watched, 0 shares/saves/follows.
+- v4 (first used on #14, debt chain): the payoff is the first spoken line; a camera slam and shake in the first 0.4 s; constant slow camera push so no frame is still; voice speed 1.3; 4 beats, about 14 s; music 4 dB louder; the CTA asks for a share ("Send this to…") instead of a comment.
+- If v4 doesn't beat the baseline, the next changes in order: a new visual style (kinetic text and big icons, no characters), reels of 8–11 s built to loop, a new topic angle, then faster cuts and a new beat.
