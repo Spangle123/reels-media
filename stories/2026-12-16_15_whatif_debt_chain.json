@@ -1,0 +1,166 @@
+{
+"slug": "15_whatif_debt_chain",
+"accent": "#42A5F5",
+"set": "city",
+"seed": 151,
+"cast": {
+"A": {
+"label": "YOU",
+"color": "#42A5F5",
+"x": 380,
+"shirt": "#42A5F5",
+"pants": "#37474F",
+"hair": "#5D4037",
+"hairstyle": "long",
+"skin": "#F1C27D"
+},
+"B": {
+"label": "SCIENTIST",
+"color": "#66BB6A",
+"x": 800,
+"flip": true,
+"shirt": "#FAFAFA",
+"pants": "#455A64",
+"hair": "#212121",
+"hairstyle": "bun",
+"skin": "#8D5524"
+}
+},
+"beats": [
+{
+"say": "What if you laid out the U.S. national debt in one dollar bills, end to end?",
+"act": {
+"A": [
+"wave"
+],
+"B": [
+"think"
+]
+},
+"fx": {
+"type": "title",
+"text": "$41 TRILLION CHAIN"
+},
+"prop": {
+"emoji": "💵",
+"do": "rain"
+},
+"hot": [
+"debt",
+"dollar",
+"end"
+]
+},
+{
+"say": "That's about forty one trillion bills.",
+"act": {
+"A": [
+"shrug"
+],
+"B": [
+"point"
+]
+},
+"set": "office",
+"fx": {
+"type": "title",
+"text": "41 TRILLION BILLS"
+},
+"hot": [
+"forty",
+"one",
+"trillion"
+]
+},
+{
+"say": "Each one is about six inches long.",
+"act": {
+"A": [
+"think"
+],
+"B": [
+"talk"
+]
+},
+"fx": {
+"type": "title",
+"text": "6.14 IN EACH"
+},
+"hot": [
+"six",
+"inches"
+]
+},
+{
+"say": "The chain would stretch almost four billion miles.",
+"act": {
+"A": [
+"celebrate"
+],
+"B": [
+"think"
+]
+},
+"set": "boardroom",
+"fx": {
+"type": "title",
+"text": "4 BILLION MILES"
+},
+"prop": {
+"emoji": "🚀",
+"do": "fly"
+},
+"hot": [
+"four",
+"billion",
+"miles"
+]
+},
+{
+"say": "That's to the Sun and back about twenty one times.",
+"act": {
+"A": [
+"laugh"
+],
+"B": [
+"celebrate"
+]
+},
+"zoom": "A",
+"fx": {
+"type": "stamp",
+"text": "SUN & BACK 21X"
+},
+"prop": {
+"emoji": "☀️",
+"do": "pop",
+"x": 540,
+"y": 420
+},
+"hot": [
+"Sun",
+"twenty",
+"one"
+]
+},
+{
+"say": "Did you think it was that far? Comment below.",
+"act": {
+"A": [
+"point"
+],
+"B": [
+"wave"
+]
+},
+"set": "city",
+"fx": {
+"type": "title",
+"text": "COMMENT ↓"
+},
+"hot": [
+"comment"
+]
+}
+]
+}

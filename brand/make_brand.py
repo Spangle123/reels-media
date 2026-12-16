@@ -46,6 +46,8 @@ EPISODES = [
     {"n": 10, "slug": "11_whatif_skip_coffee", "accent": "#2EBD59", "icon": "☕", "kicker": "WHAT IF YOU SKIPPED", "title": "YOUR $5\nCOFFEE?", "sub": "for 40 years"},
     {"n": 11, "slug": "12_whatif_penny_doubled", "accent": "#FF9F1C", "icon": "🪙", "kicker": "$1 MILLION TODAY OR", "title": "A PENNY\nDOUBLED?", "sub": "every day for 30 days"},
     {"n": 12, "slug": "13_whatif_trillion_stack", "accent": "#00BFA5", "icon": "🚀", "kicker": "WHAT IF YOU STACKED", "title": "$1 TRILLION\nIN CASH?", "sub": "in $100 bills"},
+    {"n": 13, "slug": "14_whatif_100k_bill", "accent": "#FF7043", "icon": "💵", "kicker": "AMERICA PRINTED A", "title": "$100,000\nBILL", "sub": "and you can't own it"},
+    {"n": 14, "slug": "15_whatif_debt_chain", "accent": "#42A5F5", "icon": "☀️", "kicker": "WHAT IF THE U.S. DEBT", "title": "WAS ONE\nLONG CHAIN?", "sub": "in $1 bills, end to end"},
 ]
 
 

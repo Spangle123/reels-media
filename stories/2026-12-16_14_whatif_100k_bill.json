@@ -1,0 +1,158 @@
+{
+"slug": "14_whatif_100k_bill",
+"accent": "#FF7043",
+"set": "city",
+"seed": 141,
+"cast": {
+"A": {
+"label": "YOU",
+"color": "#FF7043",
+"x": 380,
+"shirt": "#FF7043",
+"pants": "#37474F",
+"hair": "#212121",
+"hairstyle": "short",
+"skin": "#8D5524"
+},
+"B": {
+"label": "BANKER",
+"color": "#7E57C2",
+"x": 800,
+"flip": true,
+"tie": true,
+"shirt": "#263238",
+"pants": "#111",
+"hair": "#9E9E9E",
+"hairstyle": "short",
+"skin": "#F1C27D"
+}
+},
+"beats": [
+{
+"say": "What if you had a one hundred thousand dollar bill? It's real.",
+"act": {
+"A": [
+"wave"
+],
+"B": [
+"idle"
+]
+},
+"fx": {
+"type": "title",
+"text": "$100,000 BILL?"
+},
+"prop": {
+"emoji": "💵",
+"do": "pop",
+"x": 540,
+"y": 560
+},
+"hot": [
+"hundred",
+"thousand",
+"real"
+]
+},
+{
+"say": "America printed it in 1934, with Woodrow Wilson on the front.",
+"act": {
+"A": [
+"think"
+],
+"B": [
+"talk"
+]
+},
+"set": "office",
+"fx": {
+"type": "title",
+"text": "SERIES 1934"
+},
+"hot": [
+"1934",
+"Wilson"
+]
+},
+{
+"say": "It's the biggest bill the U.S. ever made.",
+"act": {
+"A": [
+"celebrate"
+],
+"B": [
+"point"
+]
+},
+"fx": {
+"type": "number",
+"from": 0,
+"to": 100000,
+"prefix": "$",
+"label": "ONE BILL"
+},
+"hot": [
+"biggest"
+]
+},
+{
+"say": "But you could never spend it. It only moved between Federal Reserve Banks.",
+"act": {
+"A": [
+"sad"
+],
+"B": [
+"shrug"
+]
+},
+"set": "boardroom",
+"fx": {
+"type": "title",
+"text": "BANKS ONLY"
+},
+"hot": [
+"never",
+"Federal",
+"Reserve"
+]
+},
+{
+"say": "And today, it's illegal for you to own one.",
+"act": {
+"A": [
+"shrug"
+],
+"B": [
+"laugh"
+]
+},
+"zoom": "A",
+"fx": {
+"type": "stamp",
+"text": "ILLEGAL TO OWN"
+},
+"hot": [
+"illegal"
+]
+},
+{
+"say": "What would you buy with it? Comment below.",
+"act": {
+"A": [
+"point"
+],
+"B": [
+"wave"
+]
+},
+"set": "city",
+"fx": {
+"type": "title",
+"text": "COMMENT ↓"
+},
+"hot": [
+"comment"
+]
+}
+]
+}
