@@ -48,3 +48,10 @@
 - Every v3 reel lands in the 116–162 view band with 32–41% skip. The format is steady but nothing has broken out of the first batch; still 0 followers, 0 comments, 0 shares, 0 saves.
 - What would move it: more shares and saves (rewatchable or useful facts), stronger first-second visuals, and real trending audio added in the app (we can't do that through the API).
 - Render note: the × character renders poorly in stamps; use "21X".
+
+## 2026-12-17 — v4 did not beat v3, so the visual style changes (v5 kinetic text)
+- #14 v4 debt chain (payoff-first, slam at 0 s, 14.7 s, share CTA): 130 views at ~16 h, 43.7% 3-s skip (worse), 7.0 s avg (~47%), 1 like, 0 shares. The faster pacing and share CTA didn't help; the skip rate got worse.
+- #13 $100,000 bill (v3): 132 views, 39.3% skip, 8.4 s (~43%).
+- Older reels haven't changed for 3 days, so the numbers stop after about a day.
+- Conclusion: the cartoon characters themselves may be the drag (they read as "kids' cartoon" in the first frame). Today's change: v5 kinetic-text engine (system/scripts/kinetic.py) with full-screen colour cards, a giant emoji, a huge Bangers headline and big stroked captions, and no characters. Also tested: 10–13 s length.
+- Engine fix: ASR writes "four cents" as "$0.4 cents"; kinetic.py rewrites it to "4 cents".
