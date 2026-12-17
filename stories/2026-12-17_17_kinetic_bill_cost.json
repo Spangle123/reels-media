@@ -1,0 +1,45 @@
+{
+"slug": "17_kinetic_bill_cost",
+"seed": 17,
+"beats": [
+{
+"say": "A hundred dollar bill costs about eleven cents to print.",
+"emoji": "💵",
+"big": "$100 = 11¢",
+"hit": true,
+"hot": [
+"hundred",
+"eleven",
+"cents"
+]
+},
+{
+"say": "A one dollar bill? Only four cents to make.",
+"emoji": "🖨️",
+"big": "$1 = 4¢",
+"hot": [
+"one",
+"four",
+"cents"
+]
+},
+{
+"say": "The paper is cheap. Money is worth what we all agree it's worth.",
+"emoji": "🤝",
+"big": "IT'S|TRUST",
+"hot": [
+"cheap",
+"agree"
+]
+},
+{
+"say": "Send this to the friend who wants to print their own.",
+"emoji": "😂",
+"big": "SEND THIS ↗",
+"hot": [
+"send",
+"print"
+]
+}
+]
+}

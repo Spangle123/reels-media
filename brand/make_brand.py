@@ -48,6 +48,8 @@ EPISODES = [
     {"n": 12, "slug": "13_whatif_trillion_stack", "accent": "#00BFA5", "icon": "🚀", "kicker": "WHAT IF YOU STACKED", "title": "$1 TRILLION\nIN CASH?", "sub": "in $100 bills"},
     {"n": 13, "slug": "14_whatif_100k_bill", "accent": "#FF7043", "icon": "💵", "kicker": "AMERICA PRINTED A", "title": "$100,000\nBILL", "sub": "and you can't own it"},
     {"n": 14, "slug": "15_whatif_debt_chain", "accent": "#42A5F5", "icon": "☀️", "kicker": "WHAT IF THE U.S. DEBT", "title": "WAS ONE\nLONG CHAIN?", "sub": "in $1 bills, end to end"},
+    {"n": 15, "slug": "16_kinetic_last_penny", "accent": "#EF6C00", "icon": "🪙", "kicker": "AMERICA LOST MONEY ON", "title": "EVERY\nPENNY", "sub": "so it made the last one"},
+    {"n": 16, "slug": "17_kinetic_bill_cost", "accent": "#00897B", "icon": "💵", "kicker": "A $100 BILL COSTS", "title": "11 CENTS", "sub": "to print"},
 ]
 
 

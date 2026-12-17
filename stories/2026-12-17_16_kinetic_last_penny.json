@@ -1,0 +1,54 @@
+{
+"slug": "16_kinetic_last_penny",
+"seed": 16,
+"beats": [
+{
+"say": "America was losing money on every single penny it made.",
+"emoji": "🪙",
+"big": "LOSING|MONEY",
+"hit": true,
+"hot": [
+"losing",
+"money",
+"penny"
+]
+},
+{
+"say": "Each one cost almost four cents to make.",
+"emoji": "🏭",
+"big": "1¢ COST 3.69¢",
+"hot": [
+"four",
+"cents"
+]
+},
+{
+"say": "And they made over three billion pennies in one year.",
+"emoji": "📦",
+"big": "3.2 BILLION|IN ONE YEAR",
+"hot": [
+"three",
+"billion"
+]
+},
+{
+"say": "So in November twenty twenty five, America made its last penny.",
+"emoji": "🛑",
+"big": "LAST PENNY|NOV 2025",
+"hit": true,
+"hot": [
+"last",
+"penny"
+]
+},
+{
+"say": "Send this to someone who still has a jar of them.",
+"emoji": "🫙",
+"big": "SEND THIS ↗",
+"hot": [
+"send",
+"jar"
+]
+}
+]
+}
