@@ -39,3 +39,6 @@
 
 ## 2026-12-17
 - v4 underperformed, so the style changed to v5 kinetic text. Posted #015 "America was losing money on every penny" at 07:58 ET; #016 "$100 bill costs 11¢ to print" scheduled 15:30 ET. Next daily run 07:43 ET 12-18.
+
+## 2026-12-18
+- v5 kinetic lost, so the format changed to cartoon dilemmas. Posted #017 "$1M to live in your car for a year?" at 07:55 ET. 15:30 ET: the Canva AI reel if Kiara approves it, otherwise #018 "$50K now or $1K/week?".

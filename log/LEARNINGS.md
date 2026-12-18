@@ -55,3 +55,10 @@
 - Older reels haven't changed for 3 days, so the numbers stop after about a day.
 - Conclusion: the cartoon characters themselves may be the drag (they read as "kids' cartoon" in the first frame). Today's change: v5 kinetic-text engine (system/scripts/kinetic.py) with full-screen colour cards, a giant emoji, a huge Bangers headline and big stroked captions, and no characters. Also tested: 10–13 s length.
 - Engine fix: ASR writes "four cents" as "$0.4 cents"; kinetic.py rewrites it to "4 cents".
+
+## 2026-12-18 — v5 kinetic text lost badly, so back to the cartoon look with a new format (dilemmas)
+- #15 last penny (kinetic): 75 views, 56.5% 3-s skip, 5.4 s avg. #16 bill cost (kinetic, 10.4 s): 148 views, 53.4% skip, 4.8 s avg. The worst skip rates since v1. Text-only cards don't hold people.
+- Ranking of looks so far by 3-s skip: v3 cartoon (32–41%) > v4 punch cartoon (43%) > v5 kinetic (53–57%).
+- Kiara's reference (a top AI account): a 3D-animated second-person dilemma ("Imagine a dead man offers you $400B…") with an on-screen countdown. Today's change: dilemma format ("would you take the deal?") on the v3 cartoon look.
+- Canva connector: create-video (H3 Max, 3D render style) works and made a 15 s test ("$10M but never use a phone again"), but the workspace still can't download from media.canva.com, so it can't be checked or captioned. It won't be posted unseen; it waits for Kiara's OK.
+- Still 0 followers, comments, shares and saves.
