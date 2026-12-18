@@ -1,0 +1,147 @@
+{
+"slug": "19_deal_50k_or_weekly",
+"accent": "#2EBD59",
+"set": "city",
+"seed": 191,
+"cast": {
+"A": {
+"label": "YOU",
+"color": "#42A5F5",
+"x": 380,
+"shirt": "#42A5F5",
+"pants": "#37474F",
+"hair": "#212121",
+"hairstyle": "short",
+"skin": "#8D5524"
+},
+"B": {
+"label": "STRANGER",
+"color": "#2EBD59",
+"x": 800,
+"flip": true,
+"tie": true,
+"shirt": "#212121",
+"pants": "#111",
+"hair": "#BDBDBD",
+"hairstyle": "short",
+"skin": "#F1C27D"
+}
+},
+"beats": [
+{
+"say": "Fifty thousand dollars right now, or one thousand dollars every week for a year?",
+"act": {
+"A": [
+"think"
+],
+"B": [
+"point"
+]
+},
+"fx": {
+"type": "title",
+"text": "$50K OR $1K/WEEK?"
+},
+"prop": {
+"emoji": "💰",
+"do": "pop",
+"x": 540,
+"y": 560
+},
+"hot": [
+"fifty",
+"thousand",
+"week"
+]
+},
+{
+"say": "Most people grab the fifty thousand.",
+"act": {
+"A": [
+"celebrate"
+],
+"B": [
+"shrug"
+]
+},
+"set": "office",
+"fx": {
+"type": "number",
+"from": 0,
+"to": 50000,
+"prefix": "$",
+"label": "TODAY"
+},
+"hot": [
+"fifty"
+]
+},
+{
+"say": "But a year has fifty two weeks.",
+"act": {
+"A": [
+"think"
+],
+"B": [
+"talk"
+]
+},
+"fx": {
+"type": "title",
+"text": "52 WEEKS"
+},
+"hot": [
+"fifty",
+"two",
+"weeks"
+]
+},
+{
+"say": "So the weekly deal pays fifty two thousand.",
+"act": {
+"A": [
+"sad"
+],
+"B": [
+"celebrate"
+]
+},
+"set": "boardroom",
+"fx": {
+"type": "number",
+"from": 0,
+"to": 52000,
+"prefix": "$",
+"label": "WEEKLY DEAL"
+},
+"prop": {
+"emoji": "💵",
+"do": "rain"
+},
+"hot": [
+"fifty",
+"two",
+"thousand"
+]
+},
+{
+"say": "Which one would you pick?",
+"act": {
+"A": [
+"point"
+],
+"B": [
+"wave"
+]
+},
+"set": "city",
+"fx": {
+"type": "title",
+"text": "WHICH ONE?"
+},
+"hot": [
+"pick"
+]
+}
+]
+}

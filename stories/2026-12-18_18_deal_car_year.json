@@ -1,0 +1,136 @@
+{
+"slug": "18_deal_car_year",
+"accent": "#FFC83D",
+"set": "city",
+"seed": 181,
+"cast": {
+"A": {
+"label": "YOU",
+"color": "#FF7043",
+"x": 380,
+"shirt": "#FF7043",
+"pants": "#37474F",
+"hair": "#212121",
+"hairstyle": "short",
+"skin": "#8D5524"
+},
+"B": {
+"label": "STRANGER",
+"color": "#FFC83D",
+"x": 800,
+"flip": true,
+"tie": true,
+"shirt": "#212121",
+"pants": "#111",
+"hair": "#BDBDBD",
+"hairstyle": "short",
+"skin": "#F1C27D"
+}
+},
+"beats": [
+{
+"say": "A stranger hands you one million dollars.",
+"act": {
+"A": [
+"celebrate"
+],
+"B": [
+"point"
+]
+},
+"fx": {
+"type": "title",
+"text": "$1,000,000"
+},
+"prop": {
+"emoji": "💵",
+"do": "rain"
+},
+"hot": [
+"million"
+]
+},
+{
+"say": "But there's one rule.",
+"act": {
+"A": [
+"think"
+],
+"B": [
+"talk"
+]
+},
+"zoom": "B",
+"fx": {
+"type": "stamp",
+"text": "ONE RULE"
+},
+"hot": [
+"rule"
+]
+},
+{
+"say": "You have to live in your car for a whole year.",
+"act": {
+"A": [
+"sad"
+],
+"B": [
+"shrug"
+]
+},
+"set": "office",
+"fx": {
+"type": "title",
+"text": "1 YEAR IN A CAR"
+},
+"prop": {
+"emoji": "🚗",
+"do": "drop"
+},
+"hot": [
+"car",
+"year"
+]
+},
+{
+"say": "No apartment. No hotel. Just the car.",
+"act": {
+"A": [
+"shrug"
+],
+"B": [
+"laugh"
+]
+},
+"fx": {
+"type": "title",
+"text": "NO HOME"
+},
+"hot": [
+"car"
+]
+},
+{
+"say": "Would you take the deal? Yes or no?",
+"act": {
+"A": [
+"point"
+],
+"B": [
+"wave"
+]
+},
+"set": "city",
+"fx": {
+"type": "title",
+"text": "YES OR NO?"
+},
+"hot": [
+"deal",
+"yes",
+"no"
+]
+}
+]
+}

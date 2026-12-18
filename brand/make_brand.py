@@ -50,6 +50,8 @@ EPISODES = [
     {"n": 14, "slug": "15_whatif_debt_chain", "accent": "#42A5F5", "icon": "☀️", "kicker": "WHAT IF THE U.S. DEBT", "title": "WAS ONE\nLONG CHAIN?", "sub": "in $1 bills, end to end"},
     {"n": 15, "slug": "16_kinetic_last_penny", "accent": "#EF6C00", "icon": "🪙", "kicker": "AMERICA LOST MONEY ON", "title": "EVERY\nPENNY", "sub": "so it made the last one"},
     {"n": 16, "slug": "17_kinetic_bill_cost", "accent": "#00897B", "icon": "💵", "kicker": "A $100 BILL COSTS", "title": "11 CENTS", "sub": "to print"},
+    {"n": 17, "slug": "18_deal_car_year", "accent": "#FFC83D", "icon": "🚗", "kicker": "WOULD YOU TAKE $1,000,000", "title": "TO LIVE IN\nYOUR CAR?", "sub": "for a whole year"},
+    {"n": 18, "slug": "19_deal_50k_or_weekly", "accent": "#2EBD59", "icon": "💰", "kicker": "WHICH WOULD YOU PICK?", "title": "$50K NOW\nOR $1K/WEEK", "sub": "for a year"},
 ]
 
 
