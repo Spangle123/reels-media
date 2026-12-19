@@ -42,3 +42,6 @@
 
 ## 2026-12-18
 - v5 kinetic lost, so the format changed to cartoon dilemmas. Posted #017 "$1M to live in your car for a year?" at 07:55 ET. 15:30 ET: the Canva AI reel if Kiara approves it, otherwise #018 "$50K now or $1K/week?".
+
+## 2026-12-19
+- Dilemma format won (best views and watch-through so far). Posted DEAL #3 (best friend gets $2M) at 07:57 ET; DEAL #4 ($10K/month or $2M) scheduled 15:30 ET. Followers 0, revenue $0.

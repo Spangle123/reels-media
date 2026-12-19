@@ -62,3 +62,11 @@
 - Kiara's reference (a top AI account): a 3D-animated second-person dilemma ("Imagine a dead man offers you $400B…") with an on-screen countdown. Today's change: dilemma format ("would you take the deal?") on the v3 cartoon look.
 - Canva connector: create-video (H3 Max, 3D render style) works and made a 15 s test ("$10M but never use a phone again"), but the workspace still can't download from media.canva.com, so it can't be checked or captioned. It won't be posted unseen; it waits for Kiara's OK.
 - Still 0 followers, comments, shares and saves.
+
+## 2026-12-19 — the DILEMMA format wins (first clear winner)
+- #18 "$50K now or $1K/week?" (cartoon dilemma, 12.4 s): 197 views at ~16 h (best ever), 37% skip, 9.8 s avg = 79% watched, 3 likes. Views > reach (197 vs 129), so people rewatched.
+- #17 "$1M to live in your car" (10.7 s): 170 views (2nd best ever), 37.9% skip, 7.5 s = 70% watched.
+- Both beat the old best (#7: 162 views, 64% watched). Watch-through is the big jump: personal choices hold people to the end.
+- #15 kinetic penny grew to 111 views but skip rose to 68%; kinetic stays retired.
+- Still 0 followers, comments, shares and saves; the "YES or NO 👇" ask hasn't produced a comment yet.
+- Keep: cartoon + dilemma, ≤ 15 s. Today's single new variable: a numbered series ("DEAL #3", "DEAL #4") plus "Follow for a new deal every day", aimed at follows.
