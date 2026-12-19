@@ -52,6 +52,8 @@ EPISODES = [
     {"n": 16, "slug": "17_kinetic_bill_cost", "accent": "#00897B", "icon": "💵", "kicker": "A $100 BILL COSTS", "title": "11 CENTS", "sub": "to print"},
     {"n": 17, "slug": "18_deal_car_year", "accent": "#FFC83D", "icon": "🚗", "kicker": "WOULD YOU TAKE $1,000,000", "title": "TO LIVE IN\nYOUR CAR?", "sub": "for a whole year"},
     {"n": 18, "slug": "19_deal_50k_or_weekly", "accent": "#2EBD59", "icon": "💰", "kicker": "WHICH WOULD YOU PICK?", "title": "$50K NOW\nOR $1K/WEEK", "sub": "for a year"},
+    {"n": 19, "slug": "20_deal3_friend_2m", "accent": "#FF7043", "icon": "🤝", "kicker": "DEAL #3", "title": "YOU GET $500K\nTHEY GET $2M", "sub": "or nobody gets anything"},
+    {"n": 20, "slug": "21_deal4_10k_month_or_2m", "accent": "#2EBD59", "icon": "💰", "kicker": "DEAL #4", "title": "$10K/MONTH\nOR $2M NOW?", "sub": "for life"},
 ]
 
 

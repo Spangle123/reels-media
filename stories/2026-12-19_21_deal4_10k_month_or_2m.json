@@ -1,0 +1,146 @@
+{
+"slug": "21_deal4_10k_month_or_2m",
+"accent": "#2EBD59",
+"set": "city",
+"seed": 211,
+"cast": {
+"A": {
+"label": "YOU",
+"color": "#42A5F5",
+"x": 380,
+"shirt": "#42A5F5",
+"pants": "#37474F",
+"hair": "#5D4037",
+"hairstyle": "cap",
+"skin": "#C68642"
+},
+"B": {
+"label": "STRANGER",
+"color": "#2EBD59",
+"x": 800,
+"flip": true,
+"tie": true,
+"shirt": "#212121",
+"pants": "#111",
+"hair": "#BDBDBD",
+"hairstyle": "short",
+"skin": "#F1C27D"
+}
+},
+"beats": [
+{
+"say": "Deal number four. Ten thousand dollars a month for life, or two million dollars today?",
+"act": {
+"A": [
+"think"
+],
+"B": [
+"point"
+]
+},
+"fx": {
+"type": "title",
+"text": "DEAL #4"
+},
+"prop": {
+"emoji": "💰",
+"do": "pop",
+"x": 540,
+"y": 560
+},
+"hot": [
+"four",
+"ten",
+"thousand",
+"two",
+"million"
+]
+},
+{
+"say": "Ten thousand a month is a hundred twenty thousand a year.",
+"act": {
+"A": [
+"shrug"
+],
+"B": [
+"talk"
+]
+},
+"set": "office",
+"fx": {
+"type": "number",
+"from": 0,
+"to": 120000,
+"prefix": "$",
+"label": "PER YEAR"
+},
+"hot": [
+"hundred",
+"twenty"
+]
+},
+{
+"say": "It takes almost seventeen years to beat two million.",
+"act": {
+"A": [
+"sad"
+],
+"B": [
+"think"
+]
+},
+"fx": {
+"type": "title",
+"text": "17 YEARS"
+},
+"hot": [
+"seventeen",
+"years"
+]
+},
+{
+"say": "After that, the monthly deal wins every single year.",
+"act": {
+"A": [
+"celebrate"
+],
+"B": [
+"celebrate"
+]
+},
+"set": "boardroom",
+"fx": {
+"type": "chart",
+"label": "FOR LIFE",
+"end": "📈"
+},
+"prop": {
+"emoji": "💵",
+"do": "rain"
+},
+"hot": [
+"monthly",
+"wins"
+]
+},
+{
+"say": "Which one do you pick?",
+"act": {
+"A": [
+"point"
+],
+"B": [
+"wave"
+]
+},
+"set": "city",
+"fx": {
+"type": "title",
+"text": "WHICH ONE?"
+},
+"hot": [
+"pick"
+]
+}
+]
+}

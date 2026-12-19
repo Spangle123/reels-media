@@ -1,0 +1,121 @@
+{
+"slug": "20_deal3_friend_2m",
+"accent": "#FF7043",
+"set": "city",
+"seed": 201,
+"cast": {
+"A": {
+"label": "YOU",
+"color": "#FF7043",
+"x": 380,
+"shirt": "#FF7043",
+"pants": "#37474F",
+"hair": "#212121",
+"hairstyle": "short",
+"skin": "#8D5524"
+},
+"B": {
+"label": "BEST FRIEND",
+"color": "#AB47BC",
+"x": 800,
+"flip": true,
+"shirt": "#AB47BC",
+"pants": "#263238",
+"hair": "#4E342E",
+"hairstyle": "long",
+"skin": "#F1C27D"
+}
+},
+"beats": [
+{
+"say": "Deal number three. You get five hundred thousand dollars.",
+"act": {
+"A": [
+"celebrate"
+],
+"B": [
+"idle"
+]
+},
+"fx": {
+"type": "title",
+"text": "DEAL #3"
+},
+"prop": {
+"emoji": "💵",
+"do": "rain"
+},
+"hot": [
+"three",
+"five",
+"hundred",
+"thousand"
+]
+},
+{
+"say": "But your best friend gets two million.",
+"act": {
+"A": [
+"sad"
+],
+"B": [
+"celebrate"
+]
+},
+"fx": {
+"type": "title",
+"text": "$2M FOR THEM"
+},
+"prop": {
+"emoji": "💰",
+"do": "pop",
+"x": 800,
+"y": 560
+},
+"hot": [
+"best",
+"friend",
+"two",
+"million"
+]
+},
+{
+"say": "And if you say no, nobody gets anything.",
+"act": {
+"A": [
+"think"
+],
+"B": [
+"shrug"
+]
+},
+"zoom": "A",
+"fx": {
+"type": "stamp",
+"text": "OR NOTHING"
+},
+"hot": [
+"nobody"
+]
+},
+{
+"say": "Do you take the deal? Yes or no?",
+"act": {
+"A": [
+"point"
+],
+"B": [
+"wave"
+]
+},
+"fx": {
+"type": "title",
+"text": "YES OR NO?"
+},
+"hot": [
+"yes",
+"no"
+]
+}
+]
+}
