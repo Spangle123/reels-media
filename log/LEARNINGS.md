@@ -70,3 +70,10 @@
 - #15 kinetic penny grew to 111 views but skip rose to 68%; kinetic stays retired.
 - Still 0 followers, comments, shares and saves; the "YES or NO 👇" ask hasn't produced a comment yet.
 - Keep: cartoon + dilemma, ≤ 15 s. Today's single new variable: a numbered series ("DEAL #3", "DEAL #4") plus "Follow for a new deal every day", aimed at follows.
+
+## 2026-12-20 — first SHARES (friend dilemmas get shared)
+- DEAL #3 "you get $500K, your best friend gets $2M, or nobody gets anything" (10.1 s): 190 views, 12 SHARES (the first shares on the account), 2 likes, 77% watched, 44% 3-s skip. People sent it to the friend it's about.
+- DEAL #4 "$10K/month for life or $2M today" (15.6 s, math-heavy): 141 views at ~16 h, 48.7% skip, 47% watched. Long math dilemmas are weaker.
+- #18 "$50K or $1K/week" now 200 views (still best views); #17 174.
+- Rule: short (≈10 s) SOCIAL dilemmas involving a friend, with a "send this to them" CTA, drive shares, and shares are what spread reels. Keep numbering. Still 0 followers.
+- Today's single new variable: a countdown timer pill (top centre, counts 00:10 → 00:00), from Kiara's reference reel. Engine: story_reel2.py --timer N (passes through story_reel3.py).

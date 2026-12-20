@@ -45,3 +45,6 @@
 
 ## 2026-12-19
 - Dilemma format won (best views and watch-through so far). Posted DEAL #3 (best friend gets $2M) at 07:57 ET; DEAL #4 ($10K/month or $2M) scheduled 15:30 ET. Followers 0, revenue $0.
+
+## 2026-12-20
+- First shares: DEAL #3 got 12. Posted DEAL #5 (friend gets $1M, never talk again) at 07:57 ET with the new countdown timer; DEAL #6 (search history) scheduled 15:30 ET. Followers 0, revenue $0.

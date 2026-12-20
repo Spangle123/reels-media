@@ -47,3 +47,4 @@ Length 20–25 s vs 35–45 s · hook types: number-first, question, "nobody tal
 - If v4 doesn't beat the baseline, the next changes in order: a new visual style (kinetic text and big icons, no characters), reels of 8–11 s built to loop, a new topic angle, then faster cuts and a new beat.
 - 2026-12-17: v4 lost to v3 (skip 43.7%). Switched to v5 kinetic text (kinetic.py). If v5 doesn't beat the best (#7: 162 views, 31.6% skip, 64% watched), the next change is 8–11 s loop-built reels, then a new topic angle.
 - 2026-12-19: WINNER is cartoon + "would you take the deal?" dilemmas (#18 197 views / 79% watched). That's the main format now, as a numbered "DEAL #n" series. Next tests, one at a time: countdown timer overlay; a Canva AI 3D version once Kiara OKs it; 8–10 s loop builds.
+- 2026-12-20: focus on friend/social "DEAL #n" dilemmas of about 10 s with "send this to …" CTAs (DEAL #3 got 12 shares). Avoid long math dilemmas. Testing a countdown timer.
