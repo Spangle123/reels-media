@@ -1,0 +1,121 @@
+{
+"slug": "23_deal6_search_history",
+"accent": "#FFC83D",
+"set": "city",
+"seed": 231,
+"cast": {
+"A": {
+"label": "YOU",
+"color": "#42A5F5",
+"x": 380,
+"shirt": "#42A5F5",
+"pants": "#37474F",
+"hair": "#5D4037",
+"hairstyle": "cap",
+"skin": "#C68642"
+},
+"B": {
+"label": "FRIENDS",
+"color": "#FFC83D",
+"x": 800,
+"flip": true,
+"shirt": "#FFB300",
+"pants": "#263238",
+"hair": "#212121",
+"hairstyle": "bun",
+"skin": "#8D5524"
+}
+},
+"beats": [
+{
+"say": "Deal number six. You get two hundred fifty thousand dollars.",
+"act": {
+"A": [
+"celebrate"
+],
+"B": [
+"idle"
+]
+},
+"fx": {
+"type": "title",
+"text": "DEAL #6"
+},
+"prop": {
+"emoji": "💰",
+"do": "pop",
+"x": 380,
+"y": 560
+},
+"hot": [
+"six",
+"two",
+"hundred",
+"fifty"
+]
+},
+{
+"say": "But your whole friend group sees your search history.",
+"act": {
+"A": [
+"sad"
+],
+"B": [
+"laugh"
+]
+},
+"zoom": "A",
+"fx": {
+"type": "stamp",
+"text": "SEARCH HISTORY"
+},
+"prop": {
+"emoji": "📱",
+"do": "pop",
+"x": 800,
+"y": 560
+},
+"hot": [
+"search",
+"history"
+]
+},
+{
+"say": "Every search. Every single one.",
+"act": {
+"A": [
+"shrug"
+],
+"B": [
+"laugh"
+]
+},
+"fx": {
+"type": "title",
+"text": "EVERY SEARCH"
+},
+"hot": [
+"every"
+]
+},
+{
+"say": "Would you take it? Send this to the friend who'd say no.",
+"act": {
+"A": [
+"point"
+],
+"B": [
+"wave"
+]
+},
+"fx": {
+"type": "title",
+"text": "YES OR NO?"
+},
+"hot": [
+"send",
+"no"
+]
+}
+]
+}

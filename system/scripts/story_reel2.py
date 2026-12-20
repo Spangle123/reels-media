@@ -283,7 +283,7 @@ def main():
     ap.add_argument("--voice", default="am_michael"); ap.add_argument("--speed", type=float, default=1.18)
     ap.add_argument("--music", default="tension"); ap.add_argument("--no-render", action="store_true")
     ap.add_argument("--gap", type=float, default=0.08); ap.add_argument("--tail", type=float, default=0.7)
-    ap.add_argument("--music-db", default="-17"); ap.add_argument("--punch", action="store_true", help="v4: slam-in hook at 0s + constant camera drift")
+    ap.add_argument("--music-db", default="-17"); ap.add_argument("--timer", type=int, default=0, help="show a countdown timer pill from N seconds to 0"); ap.add_argument("--punch", action="store_true", help="v4: slam-in hook at 0s + constant camera drift")
     a = ap.parse_args(); st = json.load(open(a.story)); o = os.path.abspath(a.out); os.makedirs(f"{o}/hf/assets", exist_ok=True)
     rnd = random.Random(st.get("seed", 11)); acc = st.get("accent", "#FFC83D")
     wav = f"{o}/voice.wav"; times = v1.voice(st["beats"], wav, a.voice, a.speed, a.gap); total = times[-1][1] + a.tail
@@ -373,9 +373,11 @@ def main():
 {chr(10).join(d_ for d_ in divs if 'class="cap' in d_)}
 <div id="flash" class="clip" data-start="0" data-duration="{total:.3f}" data-track-index="9"></div>
 <div id="bar" class="clip" data-start="0" data-duration="{total:.3f}" data-track-index="10"></div>
+{f'<div id="timer" class="clip" data-start="0" data-duration="{total:.3f}" data-track-index="11" style="position:absolute;left:390px;width:300px;text-align:center;top:28px;z-index:60;padding:8px 0;border-radius:40px;background:#E53935;color:#fff;font:900 60px Poppins,sans-serif;letter-spacing:2px;box-shadow:0 8px 0 rgba(0,0,0,.35);border:5px solid #fff">00:{a.timer:02d}</div>' if a.timer else ''}
 </div><script>
 const tl = gsap.timeline({{ paused: true }});
 tl.fromTo("#bar", {{scaleX:0.02}}, {{scaleX:1,duration:{total:.3f},ease:"none"}}, 0);
+{f'(function(){{const o={{v:{a.timer}}};const el=document.getElementById("timer");tl.to(o,{{v:0,duration:{total:.3f},ease:"none",onUpdate:()=>{{const n=Math.ceil(o.v);el.textContent="00:"+String(n).padStart(2,"0");}}}},0);tl.to("#timer",{{scale:1.12,duration:.25,yoyo:true,repeat:{max(1,int(total/0.5))-1},ease:"sine.inOut"}},0);}})();' if a.timer else ''}
 {chr(10).join(js)}
 window.__timelines["main"] = tl; tl.seek(0);
 </script></body></html>"""

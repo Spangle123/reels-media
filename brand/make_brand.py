@@ -54,6 +54,8 @@ EPISODES = [
     {"n": 18, "slug": "19_deal_50k_or_weekly", "accent": "#2EBD59", "icon": "💰", "kicker": "WHICH WOULD YOU PICK?", "title": "$50K NOW\nOR $1K/WEEK", "sub": "for a year"},
     {"n": 19, "slug": "20_deal3_friend_2m", "accent": "#FF7043", "icon": "🤝", "kicker": "DEAL #3", "title": "YOU GET $500K\nTHEY GET $2M", "sub": "or nobody gets anything"},
     {"n": 20, "slug": "21_deal4_10k_month_or_2m", "accent": "#2EBD59", "icon": "💰", "kicker": "DEAL #4", "title": "$10K/MONTH\nOR $2M NOW?", "sub": "for life"},
+    {"n": 21, "slug": "22_deal5_friend_never_talk", "accent": "#AB47BC", "icon": "📵", "kicker": "DEAL #5", "title": "YOUR BEST FRIEND\nGETS $1M", "sub": "but you never talk again"},
+    {"n": 22, "slug": "23_deal6_search_history", "accent": "#FFC83D", "icon": "📱", "kicker": "DEAL #6", "title": "$250K FOR YOUR\nSEARCH HISTORY", "sub": "your friends see all of it"},
 ]
 
 

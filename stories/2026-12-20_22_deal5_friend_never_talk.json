@@ -1,0 +1,117 @@
+{
+"slug": "22_deal5_friend_never_talk",
+"accent": "#AB47BC",
+"set": "city",
+"seed": 221,
+"cast": {
+"A": {
+"label": "YOU",
+"color": "#FF7043",
+"x": 380,
+"shirt": "#FF7043",
+"pants": "#37474F",
+"hair": "#212121",
+"hairstyle": "short",
+"skin": "#8D5524"
+},
+"B": {
+"label": "BEST FRIEND",
+"color": "#AB47BC",
+"x": 800,
+"flip": true,
+"shirt": "#AB47BC",
+"pants": "#263238",
+"hair": "#4E342E",
+"hairstyle": "long",
+"skin": "#F1C27D"
+}
+},
+"beats": [
+{
+"say": "Deal number five. Your best friend gets one million dollars.",
+"act": {
+"A": [
+"idle"
+],
+"B": [
+"celebrate"
+]
+},
+"fx": {
+"type": "title",
+"text": "DEAL #5"
+},
+"prop": {
+"emoji": "💵",
+"do": "rain"
+},
+"hot": [
+"five",
+"best",
+"friend",
+"million"
+]
+},
+{
+"say": "The catch? You can never talk to them again.",
+"act": {
+"A": [
+"sad"
+],
+"B": [
+"shrug"
+]
+},
+"zoom": "A",
+"fx": {
+"type": "stamp",
+"text": "NEVER AGAIN"
+},
+"hot": [
+"never",
+"again"
+]
+},
+{
+"say": "No texts. No calls. Nothing.",
+"act": {
+"A": [
+"sad"
+],
+"B": [
+"sad"
+]
+},
+"fx": {
+"type": "title",
+"text": "NO TEXTS. NO CALLS."
+},
+"prop": {
+"emoji": "📵",
+"do": "drop"
+},
+"hot": [
+"texts",
+"calls"
+]
+},
+{
+"say": "Would you let them take it? Send this to them.",
+"act": {
+"A": [
+"point"
+],
+"B": [
+"wave"
+]
+},
+"fx": {
+"type": "title",
+"text": "SEND IT TO THEM"
+},
+"hot": [
+"send"
+]
+}
+]
+}
