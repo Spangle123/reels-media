@@ -77,3 +77,10 @@
 - #18 "$50K or $1K/week" now 200 views (still best views); #17 174.
 - Rule: short (≈10 s) SOCIAL dilemmas involving a friend, with a "send this to them" CTA, drive shares, and shares are what spread reels. Keep numbering. Still 0 followers.
 - Today's single new variable: a countdown timer pill (top centre, counts 00:10 → 00:00), from Kiara's reference reel. Engine: story_reel2.py --timer N (passes through story_reel3.py).
+
+## 2026-12-21 — countdown timer didn't help, dropped
+- DEAL #5 "best friend gets $1M but you never talk again" (timer, 10.4 s): 158 views, 44.6% skip, 6.0 s avg (58%), 1 share, 2 likes.
+- DEAL #6 "$250K but friends see your search history" (timer, 11.4 s): 129 views at ~16 h, 52.3% skip, 5.2 s (46%).
+- Both lost to DEAL #3 (190 views, 77% watched, 12 shares) and #18 (200 views, 79%). The timer pill (top centre) may add clutter, or these topics were weaker (sad friend loss, embarrassment). The timer is dropped; the engine keeps --timer as an option.
+- Older reels have flatlined since day 1 (Instagram's first test batch only). Breaking out needs a reel that gets shares fast.
+- Today's single new variable: high-stakes / dramatic dilemmas (dying billionaire, $2B for one night alone in a mansion; button that gives you $1M but a stranger loses $1M), no timer.

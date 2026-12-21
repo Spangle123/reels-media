@@ -48,3 +48,6 @@
 
 ## 2026-12-20
 - First shares: DEAL #3 got 12. Posted DEAL #5 (friend gets $1M, never talk again) at 07:57 ET with the new countdown timer; DEAL #6 (search history) scheduled 15:30 ET. Followers 0, revenue $0.
+
+## 2026-12-21
+- Timer lost, so it's dropped. Posted DEAL #7 ($2B, one night alone in a mansion) at 07:58 ET; DEAL #8 (the button) scheduled 15:30 ET. Followers 0, shares 13 total, revenue $0.
