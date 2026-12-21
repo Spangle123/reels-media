@@ -56,6 +56,8 @@ EPISODES = [
     {"n": 20, "slug": "21_deal4_10k_month_or_2m", "accent": "#2EBD59", "icon": "💰", "kicker": "DEAL #4", "title": "$10K/MONTH\nOR $2M NOW?", "sub": "for life"},
     {"n": 21, "slug": "22_deal5_friend_never_talk", "accent": "#AB47BC", "icon": "📵", "kicker": "DEAL #5", "title": "YOUR BEST FRIEND\nGETS $1M", "sub": "but you never talk again"},
     {"n": 22, "slug": "23_deal6_search_history", "accent": "#FFC83D", "icon": "📱", "kicker": "DEAL #6", "title": "$250K FOR YOUR\nSEARCH HISTORY", "sub": "your friends see all of it"},
+    {"n": 23, "slug": "24_deal7_mansion_night", "accent": "#E53935", "icon": "🏚️", "kicker": "DEAL #7", "title": "$2 BILLION\nFOR ONE NIGHT", "sub": "alone in his mansion"},
+    {"n": 24, "slug": "25_deal8_button_stranger", "accent": "#FFC83D", "icon": "🔴", "kicker": "DEAL #8", "title": "PRESS FOR\n$1 MILLION?", "sub": "a stranger loses $1M"},
 ]
 
 

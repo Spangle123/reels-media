@@ -1,0 +1,121 @@
+{
+"slug": "24_deal7_mansion_night",
+"accent": "#E53935",
+"set": "boardroom",
+"seed": 241,
+"cast": {
+"A": {
+"label": "YOU",
+"color": "#FF7043",
+"x": 380,
+"shirt": "#FF7043",
+"pants": "#37474F",
+"hair": "#212121",
+"hairstyle": "short",
+"skin": "#8D5524"
+},
+"B": {
+"label": "BILLIONAIRE",
+"color": "#E53935",
+"x": 800,
+"flip": true,
+"tie": true,
+"shirt": "#1B1B1B",
+"pants": "#111",
+"hair": "#E0E0E0",
+"hairstyle": "bald",
+"skin": "#F1C27D"
+}
+},
+"beats": [
+{
+"say": "Deal number seven. A dying billionaire offers you his whole fortune.",
+"act": {
+"A": [
+"idle"
+],
+"B": [
+"point"
+]
+},
+"fx": {
+"type": "title",
+"text": "DEAL #7"
+},
+"prop": {
+"emoji": "💰",
+"do": "rain"
+},
+"hot": [
+"seven",
+"dying",
+"billionaire",
+"fortune"
+]
+},
+{
+"say": "Two billion dollars.",
+"act": {
+"A": [
+"celebrate"
+],
+"B": [
+"talk"
+]
+},
+"fx": {
+"type": "title",
+"text": "$2 BILLION"
+},
+"hot": [
+"two",
+"billion"
+]
+},
+{
+"say": "You just have to spend one night alone in his mansion.",
+"act": {
+"A": [
+"think"
+],
+"B": [
+"laugh"
+]
+},
+"zoom": "B",
+"fx": {
+"type": "stamp",
+"text": "ONE NIGHT ALONE"
+},
+"prop": {
+"emoji": "🏚️",
+"do": "drop"
+},
+"hot": [
+"one",
+"night",
+"alone",
+"mansion"
+]
+},
+{
+"say": "Would you do it? Send this to the friend who wouldn't last.",
+"act": {
+"A": [
+"point"
+],
+"B": [
+"wave"
+]
+},
+"fx": {
+"type": "title",
+"text": "WOULD YOU?"
+},
+"hot": [
+"send",
+"friend"
+]
+}
+]
+}

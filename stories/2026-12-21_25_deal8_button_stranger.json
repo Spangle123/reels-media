@@ -1,0 +1,116 @@
+{
+"slug": "25_deal8_button_stranger",
+"accent": "#FFC83D",
+"set": "office",
+"seed": 251,
+"cast": {
+"A": {
+"label": "YOU",
+"color": "#42A5F5",
+"x": 380,
+"shirt": "#42A5F5",
+"pants": "#37474F",
+"hair": "#5D4037",
+"hairstyle": "cap",
+"skin": "#C68642"
+},
+"B": {
+"label": "STRANGER",
+"color": "#FFC83D",
+"x": 800,
+"flip": true,
+"tie": true,
+"shirt": "#212121",
+"pants": "#111",
+"hair": "#BDBDBD",
+"hairstyle": "short",
+"skin": "#F1C27D"
+}
+},
+"beats": [
+{
+"say": "Deal number eight. Press this button and you get one million dollars.",
+"act": {
+"A": [
+"think"
+],
+"B": [
+"point"
+]
+},
+"fx": {
+"type": "title",
+"text": "DEAL #8"
+},
+"prop": {
+"emoji": "🔴",
+"do": "pop",
+"x": 540,
+"y": 560
+},
+"hot": [
+"eight",
+"button",
+"million"
+]
+},
+{
+"say": "But a random stranger somewhere loses one million dollars.",
+"act": {
+"A": [
+"sad"
+],
+"B": [
+"shrug"
+]
+},
+"zoom": "A",
+"fx": {
+"type": "stamp",
+"text": "SOMEONE LOSES $1M"
+},
+"hot": [
+"stranger",
+"loses"
+]
+},
+{
+"say": "You'll never know who.",
+"act": {
+"A": [
+"think"
+],
+"B": [
+"laugh"
+]
+},
+"fx": {
+"type": "title",
+"text": "NEVER KNOW WHO"
+},
+"hot": [
+"never"
+]
+},
+{
+"say": "Do you press it? Send this to the friend who would.",
+"act": {
+"A": [
+"point"
+],
+"B": [
+"wave"
+]
+},
+"set": "city",
+"fx": {
+"type": "title",
+"text": "PRESS IT?"
+},
+"hot": [
+"press",
+"send"
+]
+}
+]
+}
