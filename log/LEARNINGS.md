@@ -84,3 +84,8 @@
 - Both lost to DEAL #3 (190 views, 77% watched, 12 shares) and #18 (200 views, 79%). The timer pill (top centre) may add clutter, or these topics were weaker (sad friend loss, embarrassment). The timer is dropped; the engine keeps --timer as an option.
 - Older reels have flatlined since day 1 (Instagram's first test batch only). Breaking out needs a reel that gets shares fast.
 - Today's single new variable: high-stakes / dramatic dilemmas (dying billionaire, $2B for one night alone in a mansion; button that gives you $1M but a stranger loses $1M), no timer.
+
+## 2026-12-22 — high stakes hold attention; friends drive shares
+- DEAL #7 "dying billionaire, $2B, one night alone in his mansion" (11.2 s): 188 views, 35.4% skip, 8.7 s = 78% watched (ties the best retention), 1 like, 0 shares.
+- DEAL #8 "button: you get $1M, a stranger loses $1M" (11.7 s): 159 views at ~16 h, 50.5% skip, 66% watched, 0 shares. The abstract moral dilemma hooks less.
+- Pattern so far: concrete, vivid stakes (mansion, car, island) hold attention; a named friend in the deal (DEAL #3) gets shares. Today combines them: high stakes plus a friend ("bring one friend" / "switch lives with your best friend").
