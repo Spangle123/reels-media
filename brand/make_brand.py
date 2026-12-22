@@ -58,6 +58,8 @@ EPISODES = [
     {"n": 22, "slug": "23_deal6_search_history", "accent": "#FFC83D", "icon": "📱", "kicker": "DEAL #6", "title": "$250K FOR YOUR\nSEARCH HISTORY", "sub": "your friends see all of it"},
     {"n": 23, "slug": "24_deal7_mansion_night", "accent": "#E53935", "icon": "🏚️", "kicker": "DEAL #7", "title": "$2 BILLION\nFOR ONE NIGHT", "sub": "alone in his mansion"},
     {"n": 24, "slug": "25_deal8_button_stranger", "accent": "#FFC83D", "icon": "🔴", "kicker": "DEAL #8", "title": "PRESS FOR\n$1 MILLION?", "sub": "a stranger loses $1M"},
+    {"n": 25, "slug": "26_deal9_island_bring_friend", "accent": "#00BFA5", "icon": "🏝️", "kicker": "DEAL #9", "title": "$10M FOR 30\nDAYS ON AN ISLAND", "sub": "bring one friend"},
+    {"n": 26, "slug": "27_deal10_switch_lives", "accent": "#7E57C2", "icon": "🔁", "kicker": "DEAL #10", "title": "$100M TO SWITCH\nLIVES FOREVER", "sub": "with your best friend"},
 ]
 
 

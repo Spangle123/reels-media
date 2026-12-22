@@ -1,0 +1,116 @@
+{
+"slug": "27_deal10_switch_lives",
+"accent": "#7E57C2",
+"set": "boardroom",
+"seed": 271,
+"cast": {
+"A": {
+"label": "YOU",
+"color": "#42A5F5",
+"x": 380,
+"shirt": "#42A5F5",
+"pants": "#37474F",
+"hair": "#5D4037",
+"hairstyle": "cap",
+"skin": "#C68642"
+},
+"B": {
+"label": "BEST FRIEND",
+"color": "#7E57C2",
+"x": 800,
+"flip": true,
+"shirt": "#7E57C2",
+"pants": "#263238",
+"hair": "#212121",
+"hairstyle": "bun",
+"skin": "#8D5524"
+}
+},
+"beats": [
+{
+"say": "Deal number ten. You get one hundred million dollars.",
+"act": {
+"A": [
+"celebrate"
+],
+"B": [
+"idle"
+]
+},
+"fx": {
+"type": "title",
+"text": "DEAL #10"
+},
+"prop": {
+"emoji": "💵",
+"do": "rain"
+},
+"hot": [
+"ten",
+"hundred",
+"million"
+]
+},
+{
+"say": "But you have to switch lives with your best friend. Forever.",
+"act": {
+"A": [
+"sad"
+],
+"B": [
+"laugh"
+]
+},
+"zoom": "A",
+"fx": {
+"type": "stamp",
+"text": "SWITCH LIVES"
+},
+"hot": [
+"switch",
+"best",
+"friend",
+"forever"
+]
+},
+{
+"say": "Their home, their job, their family. Everything.",
+"act": {
+"A": [
+"shrug"
+],
+"B": [
+"celebrate"
+]
+},
+"fx": {
+"type": "title",
+"text": "EVERYTHING"
+},
+"hot": [
+"everything"
+]
+},
+{
+"say": "Would you do it? Send this to your best friend.",
+"act": {
+"A": [
+"point"
+],
+"B": [
+"wave"
+]
+},
+"set": "city",
+"fx": {
+"type": "title",
+"text": "WOULD YOU?"
+},
+"hot": [
+"send",
+"best",
+"friend"
+]
+}
+]
+}

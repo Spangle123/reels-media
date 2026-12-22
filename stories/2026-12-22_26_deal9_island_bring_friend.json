@@ -1,0 +1,119 @@
+{
+"slug": "26_deal9_island_bring_friend",
+"accent": "#00BFA5",
+"set": "city",
+"seed": 261,
+"cast": {
+"A": {
+"label": "YOU",
+"color": "#FF7043",
+"x": 380,
+"shirt": "#FF7043",
+"pants": "#37474F",
+"hair": "#212121",
+"hairstyle": "short",
+"skin": "#8D5524"
+},
+"B": {
+"label": "STRANGER",
+"color": "#00BFA5",
+"x": 800,
+"flip": true,
+"tie": true,
+"shirt": "#1B1B1B",
+"pants": "#111",
+"hair": "#BDBDBD",
+"hairstyle": "short",
+"skin": "#F1C27D"
+}
+},
+"beats": [
+{
+"say": "Deal number nine. A stranger offers you ten million dollars.",
+"act": {
+"A": [
+"celebrate"
+],
+"B": [
+"point"
+]
+},
+"fx": {
+"type": "title",
+"text": "DEAL #9"
+},
+"prop": {
+"emoji": "💰",
+"do": "rain"
+},
+"hot": [
+"nine",
+"ten",
+"million"
+]
+},
+{
+"say": "You just have to live alone on a tiny island for thirty days.",
+"act": {
+"A": [
+"think"
+],
+"B": [
+"laugh"
+]
+},
+"zoom": "B",
+"fx": {
+"type": "stamp",
+"text": "30 DAYS ON AN ISLAND"
+},
+"prop": {
+"emoji": "🏝️",
+"do": "drop"
+},
+"hot": [
+"island",
+"thirty",
+"days"
+]
+},
+{
+"say": "But you can bring one friend.",
+"act": {
+"A": [
+"shrug"
+],
+"B": [
+"talk"
+]
+},
+"fx": {
+"type": "title",
+"text": "+1 FRIEND"
+},
+"hot": [
+"one",
+"friend"
+]
+},
+{
+"say": "Who are you bringing? Send this to them.",
+"act": {
+"A": [
+"point"
+],
+"B": [
+"wave"
+]
+},
+"fx": {
+"type": "title",
+"text": "WHO ARE YOU BRINGING?"
+},
+"hot": [
+"who",
+"send"
+]
+}
+]
+}
