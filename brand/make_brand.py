@@ -60,6 +60,8 @@ EPISODES = [
     {"n": 24, "slug": "25_deal8_button_stranger", "accent": "#FFC83D", "icon": "🔴", "kicker": "DEAL #8", "title": "PRESS FOR\n$1 MILLION?", "sub": "a stranger loses $1M"},
     {"n": 25, "slug": "26_deal9_island_bring_friend", "accent": "#00BFA5", "icon": "🏝️", "kicker": "DEAL #9", "title": "$10M FOR 30\nDAYS ON AN ISLAND", "sub": "bring one friend"},
     {"n": 26, "slug": "27_deal10_switch_lives", "accent": "#7E57C2", "icon": "🔁", "kicker": "DEAL #10", "title": "$100M TO SWITCH\nLIVES FOREVER", "sub": "with your best friend"},
+    {"n": 27, "slug": "28_deal11_both_say_yes", "accent": "#FF7043", "icon": "🤝", "kicker": "DEAL #11", "title": "$1M EACH\nIF YOU BOTH SAY YES", "sub": "you and your best friend"},
+    {"n": 28, "slug": "29_deal12_1m_or_1k_day", "accent": "#2EBD59", "icon": "💰", "kicker": "DEAL #12", "title": "$1M NOW OR\n$1K A DAY?", "sub": "for 3 years"},
 ]
 
 

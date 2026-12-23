@@ -1,0 +1,97 @@
+{
+"slug": "29_deal12_1m_or_1k_day",
+"accent": "#2EBD59",
+"set": "city",
+"seed": 291,
+"cast": {
+"A": {
+"label": "YOU",
+"color": "#42A5F5",
+"x": 380,
+"shirt": "#42A5F5",
+"pants": "#37474F",
+"hair": "#5D4037",
+"hairstyle": "cap",
+"skin": "#C68642"
+},
+"B": {
+"label": "STRANGER",
+"color": "#2EBD59",
+"x": 800,
+"flip": true,
+"tie": true,
+"shirt": "#212121",
+"pants": "#111",
+"hair": "#BDBDBD",
+"hairstyle": "short",
+"skin": "#F1C27D"
+}
+},
+"beats": [
+{
+"say": "One million dollars now, or a thousand dollars every day for three years?",
+"act": {
+"A": [
+"think"
+],
+"B": [
+"point"
+]
+},
+"fx": {
+"type": "title",
+"text": "$1M OR $1K/DAY?"
+},
+"prop": {
+"emoji": "💰",
+"do": "pop",
+"x": 540,
+"y": 560
+},
+"hot": [
+"million",
+"thousand",
+"day"
+]
+},
+{
+"say": "The daily deal pays one point zero nine five million.",
+"act": {
+"A": [
+"celebrate"
+],
+"B": [
+"talk"
+]
+},
+"fx": {
+"type": "number",
+"from": 0,
+"to": 1095000,
+"prefix": "$",
+"label": "3 YEARS"
+},
+"hot": [
+"daily"
+]
+},
+{
+"say": "Which one do you pick?",
+"act": {
+"A": [
+"point"
+],
+"B": [
+"wave"
+]
+},
+"fx": {
+"type": "title",
+"text": "DEAL #12"
+},
+"hot": [
+"pick"
+]
+}
+]
+}

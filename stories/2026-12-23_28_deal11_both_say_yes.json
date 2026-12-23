@@ -1,0 +1,114 @@
+{
+"slug": "28_deal11_both_say_yes",
+"accent": "#FF7043",
+"set": "city",
+"seed": 281,
+"cast": {
+"A": {
+"label": "YOU",
+"color": "#FF7043",
+"x": 380,
+"shirt": "#FF7043",
+"pants": "#37474F",
+"hair": "#212121",
+"hairstyle": "short",
+"skin": "#8D5524"
+},
+"B": {
+"label": "BEST FRIEND",
+"color": "#AB47BC",
+"x": 800,
+"flip": true,
+"shirt": "#AB47BC",
+"pants": "#263238",
+"hair": "#4E342E",
+"hairstyle": "bun",
+"skin": "#F1C27D"
+}
+},
+"beats": [
+{
+"say": "Deal number eleven. You and your best friend each get one million dollars.",
+"act": {
+"A": [
+"celebrate"
+],
+"B": [
+"celebrate"
+]
+},
+"fx": {
+"type": "title",
+"text": "DEAL #11"
+},
+"prop": {
+"emoji": "💵",
+"do": "rain"
+},
+"hot": [
+"eleven",
+"best",
+"friend",
+"million"
+]
+},
+{
+"say": "But only if you both say yes, without talking first.",
+"act": {
+"A": [
+"think"
+],
+"B": [
+"think"
+]
+},
+"zoom": "B",
+"fx": {
+"type": "stamp",
+"text": "BOTH MUST SAY YES"
+},
+"hot": [
+"both",
+"yes"
+]
+},
+{
+"say": "If one of you says no, nobody gets anything.",
+"act": {
+"A": [
+"sad"
+],
+"B": [
+"shrug"
+]
+},
+"fx": {
+"type": "title",
+"text": "OR NOTHING"
+},
+"hot": [
+"nobody"
+]
+},
+{
+"say": "Send this to your best friend and see what they say.",
+"act": {
+"A": [
+"point"
+],
+"B": [
+"wave"
+]
+},
+"fx": {
+"type": "title",
+"text": "SEND IT TO THEM"
+},
+"hot": [
+"send",
+"best",
+"friend"
+]
+}
+]
+}
