@@ -89,3 +89,11 @@
 - DEAL #7 "dying billionaire, $2B, one night alone in his mansion" (11.2 s): 188 views, 35.4% skip, 8.7 s = 78% watched (ties the best retention), 1 like, 0 shares.
 - DEAL #8 "button: you get $1M, a stranger loses $1M" (11.7 s): 159 views at ~16 h, 50.5% skip, 66% watched, 0 shares. The abstract moral dilemma hooks less.
 - Pattern so far: concrete, vivid stakes (mansion, car, island) hold attention; a named friend in the deal (DEAL #3) gets shares. Today combines them: high stakes plus a friend ("bring one friend" / "switch lives with your best friend").
+
+## 2026-12-23 — stakes + friend combo lost
+- DEAL #9 "$10M, 30 days on an island, bring one friend" (11.3 s): 146 views, 35.8% skip, 70% watched, 0 shares.
+- DEAL #10 "$100M to switch lives with your best friend forever" (11.7 s): 115 views at ~16 h, 58% skip, 37% watched. The premise is too abstract and takes too long to grasp.
+- Mixing the two winners didn't add up. Back to the single best recipes. Today is an A/B across the two reels:
+  - DEAL #11: an interactive share mechanic ("you both get $1M only if you BOTH say yes without talking; send this to them and see what they say"). The answer needs the friend, so viewers have a real reason to share.
+  - DEAL #12: the #18 recipe ($1M now or $1K/day for 3 years) cut to 9 s and built to loop.
+- Reminder: every reel plateaus at ~110–200 views after day 1. Only shares have ever pushed past the first batch (DEAL #3). Still 0 followers.
