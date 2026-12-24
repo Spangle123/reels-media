@@ -48,3 +48,9 @@ Length 20–25 s vs 35–45 s · hook types: number-first, question, "nobody tal
 - 2026-12-17: v4 lost to v3 (skip 43.7%). Switched to v5 kinetic text (kinetic.py). If v5 doesn't beat the best (#7: 162 views, 31.6% skip, 64% watched), the next change is 8–11 s loop-built reels, then a new topic angle.
 - 2026-12-19: WINNER is cartoon + "would you take the deal?" dilemmas (#18 197 views / 79% watched). That's the main format now, as a numbered "DEAL #n" series. Next tests, one at a time: countdown timer overlay; a Canva AI 3D version once Kiara OKs it; 8–10 s loop builds.
 - 2026-12-20: focus on friend/social "DEAL #n" dilemmas of about 10 s with "send this to …" CTAs (DEAL #3 got 12 shares). Avoid long math dilemmas. Testing a countdown timer.
+
+## Update 2026-12-24: Kiara: "keep changing the STYLE until one works"
+- The v3 cartoon look has plateaued (~110–200 views, 0 followers after 30 reels). From now on, every daily run uses a visual style that hasn't been tried yet, unless the last new style clearly beat the best (≥ 250 views, any follows, or 5+ shares).
+- Rotation: Canva AI 3D render → Canva anime → Canva claymation → Canva cinematic → Canva storybook/felt puppets, plus local fallbacks in new styles (photo Ken Burns, split-screen price tags).
+- Canva reels can't be downloaded or checked here (media.canva.com blocked), so they post only with Kiara's OK.
+- First new style: Canva AI 3D Santa reel (VAHeqaobyI4) for 12-24 15:30, if Kiara approves it.
