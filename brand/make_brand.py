@@ -62,6 +62,8 @@ EPISODES = [
     {"n": 26, "slug": "27_deal10_switch_lives", "accent": "#7E57C2", "icon": "🔁", "kicker": "DEAL #10", "title": "$100M TO SWITCH\nLIVES FOREVER", "sub": "with your best friend"},
     {"n": 27, "slug": "28_deal11_both_say_yes", "accent": "#FF7043", "icon": "🤝", "kicker": "DEAL #11", "title": "$1M EACH\nIF YOU BOTH SAY YES", "sub": "you and your best friend"},
     {"n": 28, "slug": "29_deal12_1m_or_1k_day", "accent": "#2EBD59", "icon": "💰", "kicker": "DEAL #12", "title": "$1M NOW OR\n$1K A DAY?", "sub": "for 3 years"},
+    {"n": 29, "slug": "30_deal13_christmas_10k_or_1k_life", "accent": "#E53935", "icon": "🎁", "kicker": "DEAL #13", "title": "$10K NOW OR\n$1K EVERY XMAS?", "sub": "for the rest of your life"},
+    {"n": 30, "slug": "31_deal14_santa_5k_or_20_day", "accent": "#2E7D32", "icon": "🎅", "kicker": "DEAL #14", "title": "$5K TODAY OR\n$20 A DAY?", "sub": "all next year"},
 ]
 
 

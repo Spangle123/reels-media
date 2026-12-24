@@ -1,0 +1,99 @@
+{
+"slug": "31_deal14_santa_5k_or_20_day",
+"accent": "#2E7D32",
+"set": "city",
+"seed": 311,
+"cast": {
+"A": {
+"label": "YOU",
+"color": "#42A5F5",
+"x": 380,
+"shirt": "#42A5F5",
+"pants": "#37474F",
+"hair": "#212121",
+"hairstyle": "short",
+"skin": "#8D5524"
+},
+"B": {
+"label": "SANTA",
+"color": "#E53935",
+"x": 800,
+"flip": true,
+"shirt": "#E53935",
+"pants": "#111",
+"hair": "#F5F5F5",
+"hairstyle": "short",
+"skin": "#F1C27D"
+}
+},
+"beats": [
+{
+"say": "Santa offers you five thousand dollars today, or twenty dollars every day all next year?",
+"act": {
+"A": [
+"think"
+],
+"B": [
+"point"
+]
+},
+"fx": {
+"type": "title",
+"text": "$5K OR $20/DAY?"
+},
+"prop": {
+"emoji": "🎅",
+"do": "pop",
+"x": 540,
+"y": 560
+},
+"hot": [
+"five",
+"thousand",
+"twenty",
+"every",
+"day"
+]
+},
+{
+"say": "Twenty a day adds up to seven thousand three hundred.",
+"act": {
+"A": [
+"celebrate"
+],
+"B": [
+"talk"
+]
+},
+"fx": {
+"type": "number",
+"from": 0,
+"to": 7300,
+"prefix": "$",
+"label": "365 DAYS"
+},
+"hot": [
+"seven",
+"thousand"
+]
+},
+{
+"say": "Which one do you pick?",
+"act": {
+"A": [
+"point"
+],
+"B": [
+"wave"
+]
+},
+"fx": {
+"type": "title",
+"text": "DEAL #14"
+},
+"hot": [
+"pick"
+]
+}
+]
+}

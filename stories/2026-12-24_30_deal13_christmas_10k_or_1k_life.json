@@ -1,0 +1,97 @@
+{
+"slug": "30_deal13_christmas_10k_or_1k_life",
+"accent": "#E53935",
+"set": "city",
+"seed": 301,
+"cast": {
+"A": {
+"label": "YOU",
+"color": "#2E7D32",
+"x": 380,
+"shirt": "#2E7D32",
+"pants": "#37474F",
+"hair": "#212121",
+"hairstyle": "short",
+"skin": "#8D5524"
+},
+"B": {
+"label": "SANTA",
+"color": "#E53935",
+"x": 800,
+"flip": true,
+"shirt": "#E53935",
+"pants": "#111",
+"hair": "#F5F5F5",
+"hairstyle": "short",
+"skin": "#F1C27D"
+}
+},
+"beats": [
+{
+"say": "Ten thousand dollars this Christmas, or a thousand dollars every Christmas for the rest of your life?",
+"act": {
+"A": [
+"think"
+],
+"B": [
+"point"
+]
+},
+"fx": {
+"type": "title",
+"text": "$10K OR $1K/XMAS?"
+},
+"prop": {
+"emoji": "🎁",
+"do": "pop",
+"x": 540,
+"y": 560
+},
+"hot": [
+"ten",
+"thousand",
+"every",
+"christmas"
+]
+},
+{
+"say": "Live fifty more Christmases, and that's fifty thousand.",
+"act": {
+"A": [
+"celebrate"
+],
+"B": [
+"talk"
+]
+},
+"fx": {
+"type": "number",
+"from": 0,
+"to": 50000,
+"prefix": "$",
+"label": "50 CHRISTMASES"
+},
+"hot": [
+"fifty"
+]
+},
+{
+"say": "Which one do you pick?",
+"act": {
+"A": [
+"point"
+],
+"B": [
+"wave"
+]
+},
+"fx": {
+"type": "title",
+"text": "DEAL #13"
+},
+"hot": [
+"pick"
+]
+}
+]
+}
