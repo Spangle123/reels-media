@@ -97,3 +97,9 @@
   - DEAL #11: an interactive share mechanic ("you both get $1M only if you BOTH say yes without talking; send this to them and see what they say"). The answer needs the friend, so viewers have a real reason to share.
   - DEAL #12: the #18 recipe ($1M now or $1K/day for 3 years) cut to 9 s and built to loop.
 - Reminder: every reel plateaus at ~110–200 views after day 1. Only shares have ever pushed past the first batch (DEAL #3). Still 0 followers.
+
+## 2026-12-24 — the 9 s A-or-B choice wins on watch time
+- DEAL #12 "$1M now or $1K/day for 3 years" (9.2 s): 197 views at ~16 h, 82% watched (highest yet), views > reach (197 vs 122) so people rewatched and the loop works. Skip is 50%, so the opening frame is the weak spot.
+- DEAL #11 "you both get $1M only if you BOTH say yes" (13.1 s): 160 views, 52% watched, only 1 share. The interactive share ask didn't pull shares the way DEAL #3 did.
+- Best recipe now: short (9–10 s) A-or-B money choices with a math payoff that loops. Today's single new variable: a seasonal Christmas framing (Dec 24), on both reels.
+- Still 0 followers after 30 reels; total shares 14. Views are capped by Instagram's first test batch (~110–200).
