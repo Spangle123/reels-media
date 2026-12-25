@@ -103,3 +103,10 @@
 - DEAL #11 "you both get $1M only if you BOTH say yes" (13.1 s): 160 views, 52% watched, only 1 share. The interactive share ask didn't pull shares the way DEAL #3 did.
 - Best recipe now: short (9–10 s) A-or-B money choices with a math payoff that loops. Today's single new variable: a seasonal Christmas framing (Dec 24), on both reels.
 - Still 0 followers after 30 reels; total shares 14. Views are capped by Instagram's first test batch (~110–200).
+
+## 2026-12-25 — Christmas framing lost; new STYLE: v6 split-screen showdown
+- DEAL #13 "$10K this Christmas or $1K every Christmas" (cartoon, 10.1 s): 148 views, 44.7% skip, 66% watched, 0 shares.
+- DEAL #14 "Santa: $5K or $20/day" (cartoon backup, 10.2 s): 147 views, 56.3% skip, 59% watched. The Canva 3D version (VAHeqaobyI4) wasn't approved in time.
+- Kiara (12-24): the cartoon style "sucks", so keep changing the STYLE until one works. The cartoon is retired as the main look.
+- New today: v6 "showdown" (system/scripts/showdown.py, generated from kinetic.py by make_showdown.py). Two bold price-tag panels (A on top, B below) with a spinning VS badge. Each option pops as it's spoken, then the winner gets a WINNER tag, the loser dims and the total counts up. About 7.5 s, both prices readable at frame 0 (aimed at the 50% early skip). No cover image; frame 0 is the cover.
+- Windsor no longer returns reel 1 (Blockbuster), so it may have been removed. To check.

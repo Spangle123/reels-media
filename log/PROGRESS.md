@@ -60,3 +60,6 @@
 
 ## 2026-12-24
 - The 9 s A-or-B won (82% watched). Posted DEAL #13 ($10K this Christmas or $1K every Christmas for life) at 07:57 ET; DEAL #14 (Santa: $5K or $20/day) scheduled 15:30 ET. Followers 0, shares 14 total, revenue $0.
+
+## 2026-12-25
+- New style v6 split-screen showdown. Posted DEAL #15 ($30K or $100/day) at 07:58 ET; DEAL #16 ($50K or $100/week) scheduled 15:30 ET. Canva 3D reel still waiting on Kiara's OK. Followers 0, shares 14 total, revenue $0.
