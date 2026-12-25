@@ -1,0 +1,57 @@
+{
+"slug": "33_deal16_50k_or_100_week",
+"seed": 33,
+"a": {
+"emoji": "💰",
+"price": "$50,000",
+"label": "RIGHT NOW",
+"color": "#2E7D32"
+},
+"b": {
+"emoji": "🗓️",
+"price": "$100/WEEK",
+"label": "FOR 5 YEARS",
+"color": "#EF6C00"
+},
+"beats": [
+{
+"say": "Fifty thousand dollars right now,",
+"show": "a",
+"hot": [
+"fifty",
+"thousand"
+]
+},
+{
+"say": "or a hundred dollars every week for five years?",
+"show": "b",
+"hot": [
+"hundred",
+"week",
+"five"
+]
+},
+{
+"say": "The weekly deal only pays twenty six thousand.",
+"show": "reveal",
+"winner": "a",
+"total": {
+"to": 26000,
+"prefix": "$"
+},
+"hot": [
+"only",
+"twenty",
+"six"
+],
+"total_on": "b"
+},
+{
+"say": "Which one do you pick?",
+"show": "ask",
+"hot": [
+"pick"
+]
+}
+]
+}

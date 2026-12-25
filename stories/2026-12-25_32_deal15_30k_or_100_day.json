@@ -1,0 +1,54 @@
+{
+"slug": "32_deal15_30k_or_100_day",
+"seed": 32,
+"a": {
+"emoji": "💵",
+"price": "$30,000",
+"label": "TODAY",
+"color": "#1565C0"
+},
+"b": {
+"emoji": "📅",
+"price": "$100/DAY",
+"label": "FOR 1 YEAR",
+"color": "#C2185B"
+},
+"beats": [
+{
+"say": "Thirty thousand dollars today,",
+"show": "a",
+"hot": [
+"thirty",
+"thousand"
+]
+},
+{
+"say": "or a hundred dollars every day for a year?",
+"show": "b",
+"hot": [
+"hundred",
+"every",
+"day"
+]
+},
+{
+"say": "The daily deal pays thirty six thousand five hundred.",
+"show": "reveal",
+"winner": "b",
+"total": {
+"to": 36500,
+"prefix": "$"
+},
+"hot": [
+"daily"
+]
+},
+{
+"say": "Which one do you pick?",
+"show": "ask",
+"hot": [
+"pick"
+]
+}
+]
+}
