@@ -63,3 +63,6 @@
 
 ## 2026-12-25
 - New style v6 split-screen showdown. Posted DEAL #15 ($30K or $100/day) at 07:58 ET; DEAL #16 ($50K or $100/week) scheduled 15:30 ET. Canva 3D reel still waiting on Kiara's OK. Followers 0, shares 14 total, revenue $0.
+
+## 2026-12-26
+- v6 lost, so the new style is v7 text-message story. Posted DEAL #17 ($1M, never eat your favorite food) at 07:57 ET; DEAL #18 ($500/day, wake at 4AM) scheduled 15:30 ET. Followers 0, shares 14 total, revenue $0.

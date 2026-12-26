@@ -110,3 +110,9 @@
 - Kiara (12-24): the cartoon style "sucks", so keep changing the STYLE until one works. The cartoon is retired as the main look.
 - New today: v6 "showdown" (system/scripts/showdown.py, generated from kinetic.py by make_showdown.py). Two bold price-tag panels (A on top, B below) with a spinning VS badge. Each option pops as it's spoken, then the winner gets a WINNER tag, the loser dims and the total counts up. About 7.5 s, both prices readable at frame 0 (aimed at the 50% early skip). No cover image; frame 0 is the cover.
 - Windsor no longer returns reel 1 (Blockbuster), so it may have been removed. To check.
+
+## 2026-12-26 — v6 showdown didn't win; new STYLE: v7 text-message story
+- DEAL #15 "$30K or $100/day" (v6 split-screen, 7.4 s): 166 views, 57.1% skip, 78% watched, 1 like.
+- DEAL #16 "$50K or $100/week" (v6, 7.8 s): 161 views at ~16 h, 61.7% skip, 69% watched.
+- Same plateau (~160 views) and a worse 3-s skip than the cartoon. Price tags alone don't stop the scroll. Retired.
+- New today: v7 chat-text story (system/scripts/chat.py, generated from kinetic.py by make_chat.py). A dark phone chat with "Unknown Number"; the offer arrives as texts with typing dots; two voices (them = am_michael, me = af_heart); big YES/NO buttons at the end. A familiar "fake text story" reel format, with no real app branding.
