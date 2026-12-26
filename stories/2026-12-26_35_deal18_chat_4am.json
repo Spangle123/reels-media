@@ -1,0 +1,31 @@
+{
+"slug": "35_deal18_chat_4am",
+"seed": 35,
+"contact": "Unknown Number",
+"avatar": "🎩",
+"beats": [
+{
+"from": "them",
+"say": "Want five hundred dollars a day for the rest of your life?",
+"text": "Want $500 a day for the rest of your life?"
+},
+{
+"from": "me",
+"say": "Obviously. What's the catch?"
+},
+{
+"from": "them",
+"say": "You have to wake up at 4 a.m. every single day.",
+"text": "You have to wake up at 4AM. Every. Single. Day.",
+"hit": true
+},
+{
+"from": "me",
+"say": "Even weekends?"
+},
+{
+"from": "them",
+"say": "Even weekends. Yes or no?"
+}
+]
+}

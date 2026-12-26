@@ -1,0 +1,30 @@
+{
+"slug": "34_deal17_chat_favorite_food",
+"seed": 34,
+"contact": "Unknown Number",
+"avatar": "💼",
+"beats": [
+{
+"from": "them",
+"say": "I'll give you one million dollars. Right now.",
+"text": "I'll give you $1,000,000. Right now."
+},
+{
+"from": "me",
+"say": "What's the catch?"
+},
+{
+"from": "them",
+"say": "You can never eat your favorite food again.",
+"hit": true
+},
+{
+"from": "me",
+"say": "Like... ever?"
+},
+{
+"from": "them",
+"say": "Ever. Deal or no deal?"
+}
+]
+}
