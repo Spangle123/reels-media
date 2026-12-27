@@ -54,3 +54,6 @@ Length 20–25 s vs 35–45 s · hook types: number-first, question, "nobody tal
 - Rotation: Canva AI 3D render → Canva anime → Canva claymation → Canva cinematic → Canva storybook/felt puppets, plus local fallbacks in new styles (photo Ken Burns, split-screen price tags).
 - Canva reels can't be downloaded or checked here (media.canva.com blocked), so they post only with Kiara's OK.
 - First new style: Canva AI 3D Santa reel (VAHeqaobyI4) for 12-24 15:30, if Kiara approves it.
+- 12-25: v6 split-screen price tags (lost, ~160 views). 12-26: v7 text-message story (lost badly, 74 and 16 views). 12-27: v8 game show doors (gameshow.py).
+- Untried local styles left: bank-app balance ticking up, news-flash lower thirds (clearly hypothetical), photo Ken Burns. Canva styles still need Kiara's OK.
+- Takeaway so far: styles with a big, colourful first frame (cartoon, game show) beat dark or text-heavy ones (chat). Keep the first frame bright with the offer in big text.

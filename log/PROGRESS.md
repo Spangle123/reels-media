@@ -66,3 +66,6 @@
 
 ## 2026-12-26
 - v6 lost, so the new style is v7 text-message story. Posted DEAL #17 ($1M, never eat your favorite food) at 07:57 ET; DEAL #18 ($500/day, wake at 4AM) scheduled 15:30 ET. Followers 0, shares 14 total, revenue $0.
+
+## 2026-12-27
+- v7 chat lost (74 and 16 views), so the new style is v8 game show. Posted DEAL #19 ($100K or coin flip for $1M) at 07:52 ET; DEAL #20 (dream house you can't sell or $750K) scheduled 15:30 ET. Followers 0, shares 14 total, revenue $0.

@@ -116,3 +116,9 @@
 - DEAL #16 "$50K or $100/week" (v6, 7.8 s): 161 views at ~16 h, 61.7% skip, 69% watched.
 - Same plateau (~160 views) and a worse 3-s skip than the cartoon. Price tags alone don't stop the scroll. Retired.
 - New today: v7 chat-text story (system/scripts/chat.py, generated from kinetic.py by make_chat.py). A dark phone chat with "Unknown Number"; the offer arrives as texts with typing dots; two voices (them = am_michael, me = af_heart); big YES/NO buttons at the end. A familiar "fake text story" reel format, with no real app branding.
+
+## 2026-12-27 — v7 text-message story LOST badly; new STYLE: v8 game show
+- DEAL #17 "$1M but never eat your favorite food" (v7 chat, 9.5 s): 74 views at 24 h (worst ever), 54% skip, 5.7 s watched.
+- DEAL #18 "$500/day but wake at 4AM" (v7 chat): 16 views at ~17 h, 64% skip.
+- The dark phone screen, with no big text in the first frame, didn't stop the scroll, and reach fell (possibly distribution dipping too). Retired.
+- New today: v8 game show (system/scripts/gameshow.py). A purple stage with sweeping spotlights, a bulb marquee "DEAL #n", and two doors that swing open (door 1 hinges left, door 2 right) to show prizes with confetti. Host voice, big captions, DOOR 1 / DOOR 2 buttons. The first line states both options ("A hundred grand, or a shot at a million").
