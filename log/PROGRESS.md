@@ -69,3 +69,6 @@
 
 ## 2026-12-27
 - v7 chat lost (74 and 16 views), so the new style is v8 game show. Posted DEAL #19 ($100K or coin flip for $1M) at 07:52 ET; DEAL #20 (dream house you can't sell or $750K) scheduled 15:30 ET. Followers 0, shares 14 total, revenue $0.
+
+## 2026-12-28
+- v8 game show lost (75 and 46 views, 84% skip), so the new style is v9 bank app. Posted DEAL #21 ($2M but your balance is public forever) at 07:49 ET; DEAL #22 ($10K/month but never quit your job) scheduled 15:30 ET. Followers 0, shares 14 total, revenue $0.

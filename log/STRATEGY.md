@@ -57,3 +57,4 @@ Length 20–25 s vs 35–45 s · hook types: number-first, question, "nobody tal
 - 12-25: v6 split-screen price tags (lost, ~160 views). 12-26: v7 text-message story (lost badly, 74 and 16 views). 12-27: v8 game show doors (gameshow.py).
 - Untried local styles left: bank-app balance ticking up, news-flash lower thirds (clearly hypothetical), photo Ken Burns. Canva styles still need Kiara's OK.
 - Takeaway so far: styles with a big, colourful first frame (cartoon, game show) beat dark or text-heavy ones (chat). Keep the first frame bright with the offer in big text.
+- 12-28: v8 game show lost (75 / 46 views, 84% skip). v9 bank-app balance (bankapp.py) today. Reach has fallen below ~120 views per reel for 3 days across styles, so the next tests should change length and pacing (6–8 s, offer as text at frame 0) and try Instagram's trial reels, not just the look.

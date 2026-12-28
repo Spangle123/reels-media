@@ -122,3 +122,10 @@
 - DEAL #18 "$500/day but wake at 4AM" (v7 chat): 16 views at ~17 h, 64% skip.
 - The dark phone screen, with no big text in the first frame, didn't stop the scroll, and reach fell (possibly distribution dipping too). Retired.
 - New today: v8 game show (system/scripts/gameshow.py). A purple stage with sweeping spotlights, a bulb marquee "DEAL #n", and two doors that swing open (door 1 hinges left, door 2 right) to show prizes with confetti. Host voice, big captions, DOOR 1 / DOOR 2 buttons. The first line states both options ("A hundred grand, or a shot at a million").
+
+## 2026-12-28 — v8 game show LOST; new STYLE: v9 bank-app balance
+- DEAL #19 "$100K or coin flip for $1M" (v8, 11.8 s): 75 views at 24 h, 84% skip (worst skip yet), 3.2 s watched.
+- DEAL #20 "dream house you can't sell or $750K" (v8, 13.3 s): 46 views at ~17 h, 60% skip.
+- DEAL #18 (v7 chat) grew late to 117 views but with 90% skip.
+- Since 12-26 every reel is under ~120 views with skip rising (54–90%), whatever the style. Possible causes: reels too long or too slow to reach the offer (game show took ~3 s to say both options), or the account getting less reach. Style alone isn't the lever. Next ideas after v9: 6–8 s reels with the offer as on-screen text at frame 0, plus a trial reel to non-followers.
+- New today: v9 bank-app balance (system/scripts/bankapp.py). A bright mint-to-blue banking screen (generic, no bank brand) with a push notification "+$2,000,000" at frame 0; the balance counts up; a red "Condition" banner (the catch) turns the header red; ACCEPT / DECLINE buttons.
