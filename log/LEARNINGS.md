@@ -129,3 +129,9 @@
 - DEAL #18 (v7 chat) grew late to 117 views but with 90% skip.
 - Since 12-26 every reel is under ~120 views with skip rising (54–90%), whatever the style. Possible causes: reels too long or too slow to reach the offer (game show took ~3 s to say both options), or the account getting less reach. Style alone isn't the lever. Next ideas after v9: 6–8 s reels with the offer as on-screen text at frame 0, plus a trial reel to non-followers.
 - New today: v9 bank-app balance (system/scripts/bankapp.py). A bright mint-to-blue banking screen (generic, no bank brand) with a push notification "+$2,000,000" at frame 0; the balance counts up; a red "Condition" banner (the catch) turns the header red; ACCEPT / DECLINE buttons.
+
+## 2026-12-29 — v9 bank app: REACH COLLAPSE; new STYLE: v10 receipt printer
+- DEAL #21 "$2M but your balance is public" (v9): 9 views at 24 h. DEAL #22 "$10K/month but never quit": 0 views at ~17 h.
+- Earlier reels kept growing a little (DEAL #20: 46 to 102 views; DEAL #18: 16 to 117), but new reels now get almost no first push. Dropping from ~100 to 0–9 points to the account, not the style: possibly an Instagram restriction, the "not eligible for recommendations" status, or a flag on the fake bank-balance look. Asked Kiara to check Account Status in the Instagram app (we can't see it from here).
+- New today: v10 receipt (system/scripts/receipt.py). Bright yellow, a giant "$1,000,000 / FOR YOU. ONE CATCH." from frame 0, a till receipt printing the catch in red, and an ACCEPT? stamp. 6–7 s.
+- Test: DEAL #23 posted as a normal reel; DEAL #24 posts at 15:30 as a TRIAL reel (shown to non-followers, auto-shared if it does well) to see if trial reels get the reach normal ones don't.
