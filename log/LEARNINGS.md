@@ -136,3 +136,10 @@
 - New today: v10 receipt (system/scripts/receipt.py). Bright yellow, a giant "$1,000,000 / FOR YOU. ONE CATCH." from frame 0, a till receipt printing the catch in red, and an ACCEPT? stamp. 6–7 s.
 - Test: DEAL #23 posted as a normal reel; DEAL #24 posts at 15:30 as a TRIAL reel (shown to non-followers, auto-shared if it does well) to see if trial reels get the reach normal ones don't.
 - 12-29 15:30: the trial reel was REFUSED by Instagram (the account has too few followers for trial reels), so DEAL #24 went out as a normal reel. Trial reels aren't an option until the account has followers.
+
+## 2026-12-30 — v10 receipt: still blocked; CONTROL test with the best-ever format
+- DEAL #23 (v10 receipt, normal reel): 2 views at 24 h. DEAL #24 (v10; trial reel refused, posted normal): 0 views at ~17 h.
+- DEAL #21: 10 views at ~48 h. DEAL #22: 4 views at ~40 h, 100% skip.
+- Verdict: four reels in two styles got 0–10 views, so reach is blocked at the account level. More new styles prove nothing until that's fixed.
+- Control today: DEAL #25 in the v3 cartoon A-or-B format (same as DEAL #12, which got 197 views). If it also gets about 0, the block is confirmed.
+- No 15:30 post today, to avoid posting into a block (heavy posting into a restriction can make it worse).
