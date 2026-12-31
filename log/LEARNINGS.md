@@ -143,3 +143,9 @@
 - Verdict: four reels in two styles got 0–10 views, so reach is blocked at the account level. More new styles prove nothing until that's fixed.
 - Control today: DEAL #25 in the v3 cartoon A-or-B format (same as DEAL #12, which got 197 views). If it also gets about 0, the block is confirmed.
 - No 15:30 post today, to avoid posting into a block (heavy posting into a restriction can make it worse).
+
+## 2026-12-31 — CONTROL RESULT: reach is BACK with the cartoon format
+- DEAL #25 (v3 cartoon A-or-B, control): 166 views at 24 h, 87% watched (8.8 of 10.0 s), 42% skip, 2 likes. That's close to the best ever (201 views / 82%).
+- The receipt reels stayed at 3 and 1 views.
+- So the 0–10-view reels weren't (only) an account block: the newest styles (bank-app UI, receipt) got almost no first push, while the cartoon format still gets 150–200. Possible reasons: the original cartoon characters are judged "original content", the UI/receipt mockups look like templated or low-effort content, or those reels were too short for Instagram to test (5.8–8.5 s).
+- Plan: keep the cartoon A-or-B as the BASELINE every day (one slot) and test one new style in the other slot. Today: v11 news-flash (system/scripts/newsflash.py, labelled WHAT-IF NEWS · HYPOTHETICAL) at 07:48; cartoon DEAL #27 at 15:30.
