@@ -149,3 +149,8 @@
 - The receipt reels stayed at 3 and 1 views.
 - So the 0–10-view reels weren't (only) an account block: the newest styles (bank-app UI, receipt) got almost no first push, while the cartoon format still gets 150–200. Possible reasons: the original cartoon characters are judged "original content", the UI/receipt mockups look like templated or low-effort content, or those reels were too short for Instagram to test (5.8–8.5 s).
 - Plan: keep the cartoon A-or-B as the BASELINE every day (one slot) and test one new style in the other slot. Today: v11 news-flash (system/scripts/newsflash.py, labelled WHAT-IF NEWS · HYPOTHETICAL) at 07:48; cartoon DEAL #27 at 15:30.
+
+## 2027-01-01 — stats cache looks stale; no verdict on v11
+- Windsor returned exactly the same numbers for DEAL #25 as on 12-31 (166 views, 8,763 ms avg watch) and flat zeros for DEAL #26 (news-flash) and DEAL #27 (cartoon baseline). force_refresh isn't on our Windsor plan ("data comes from the cache").
+- Either the cache didn't update over New Year's, or reach dropped to zero for both styles. Can't tell yet, so no verdict.
+- Posted only one reel today: DEAL #28 (cartoon baseline, "$100K or $300/day"). No 15:30 post and no new-style test until the numbers move.
