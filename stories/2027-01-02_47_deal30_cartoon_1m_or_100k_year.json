@@ -1,0 +1,97 @@
+{
+"slug": "47_deal30_cartoon_1m_or_100k_year",
+"accent": "#2EBD59",
+"set": "city",
+"seed": 331,
+"cast": {
+"A": {
+"label": "YOU",
+"color": "#42A5F5",
+"x": 380,
+"shirt": "#42A5F5",
+"pants": "#37474F",
+"hair": "#5D4037",
+"hairstyle": "cap",
+"skin": "#C68642"
+},
+"B": {
+"label": "STRANGER",
+"color": "#2EBD59",
+"x": 800,
+"flip": true,
+"tie": true,
+"shirt": "#212121",
+"pants": "#111",
+"hair": "#BDBDBD",
+"hairstyle": "short",
+"skin": "#F1C27D"
+}
+},
+"beats": [
+{
+"say": "One million dollars now, or one hundred thousand dollars a year for twelve years?",
+"act": {
+"A": [
+"think"
+],
+"B": [
+"point"
+]
+},
+"fx": {
+"type": "title",
+"text": "$1M OR $100K/YEAR?"
+},
+"prop": {
+"emoji": "💰",
+"do": "pop",
+"x": 540,
+"y": 560
+},
+"hot": [
+"million",
+"hundred",
+"twelve"
+]
+},
+{
+"say": "The yearly deal pays one point two million.",
+"act": {
+"A": [
+"celebrate"
+],
+"B": [
+"talk"
+]
+},
+"fx": {
+"type": "number",
+"from": 0,
+"to": 1200000,
+"prefix": "$",
+"label": "12 YEARS"
+},
+"hot": [
+"yearly"
+]
+},
+{
+"say": "Which one do you pick?",
+"act": {
+"A": [
+"point"
+],
+"B": [
+"wave"
+]
+},
+"fx": {
+"type": "title",
+"text": "DEAL #30"
+},
+"hot": [
+"pick"
+]
+}
+]
+}
