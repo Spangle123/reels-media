@@ -154,3 +154,9 @@
 - Windsor returned exactly the same numbers for DEAL #25 as on 12-31 (166 views, 8,763 ms avg watch) and flat zeros for DEAL #26 (news-flash) and DEAL #27 (cartoon baseline). force_refresh isn't on our Windsor plan ("data comes from the cache").
 - Either the cache didn't update over New Year's, or reach dropped to zero for both styles. Can't tell yet, so no verdict.
 - Posted only one reel today: DEAL #28 (cartoon baseline, "$100K or $300/day"). No 15:30 post and no new-style test until the numbers move.
+
+## 2027-01-02 — cartoon still works; the 12-31 test was void
+- DEAL #28 (cartoon, 1-1): 180 views at ~24 h, 80% watched (7.9 of 9.9 s), 35% skip (the best skip in weeks), 1 like.
+- DEAL #26 (news-flash) and DEAL #27 (cartoon baseline), both posted 12-31: still 0 views. Both reels that day got nothing, whatever the style, so it was a day-level distribution failure (New Year's Eve?), not a verdict on news-flash. DEAL #25's numbers being frozen just means it stopped getting views.
+- Today: re-test v11 news-flash (DEAL #29, 07:47) against the cartoon baseline (DEAL #30, 15:30).
+- Stats note: Windsor's 14-day window no longer includes the 12-19 reel with 12 shares, so the window total shows only 2 shares. Lifetime shares stay at 14.

@@ -84,3 +84,6 @@
 
 ## 2027-01-01
 - Stats looked frozen (DEAL #25 unchanged, DEAL #26/#27 at 0). Posted one cartoon reel, DEAL #28 ($100K or $300/day for a year). No 15:30 post. Followers 0, shares 14 total, revenue $0.
+
+## 2027-01-02
+- DEAL #28 (cartoon) got 180 views and 80% watched. The 12-31 reels (both styles) got 0, so that test was void. Re-testing news-flash: DEAL #29 ($2M but never use social media again) at 07:47 ET; cartoon baseline DEAL #30 ($1M or $100K/year for 12 years) at 15:30 ET. Followers 0, shares 14 lifetime, revenue $0.
